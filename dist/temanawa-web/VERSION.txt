@@ -1,0 +1,9 @@
+Avian Age: Te Manawa — deploy build
+release:  1.0.0-rc.1
+built:    2026-11-16T21:17:16.944Z
+commit:   0765261262841ea0a13197253668783832c394d1 (0765261-dirty) (uncommitted changes present at build time)
+branch:   claude/sound-effects-bird-audio-52bb80
+committed:2026-11-17T10:11:34+13:00
+engine:   CONFIG.version 0.3 (TeManawa_sketch.js)
+files:    1083, 94.3 MB
+This folder is what tools/serve.js serves; the museum build wraps it in the kiosk shell (electron/).

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Avian Age: Te Manawa</title>
+
+    <!-- p5.min.js: esbuild-minified from vendored p5.js v1.11.11 (5.4 MB -> 1.4 MB) —
+         p5 was the largest item in the cold-boot budget. Full p5.js kept for debugging.
+         Regenerate: npx esbuild p5.js --minify --legal-comments=none --outfile=p5.min.js -->
+    <script src="p5.min.js"></script>
+    <!-- p5.sound is no longer loaded: TeManawa_audio.js drives Web Audio directly (one context, one
+         limiter). The file stays in the repo; nothing references it. -->
+
+    <link rel="stylesheet" type="text/css" href="style.css">
+  </head>
+  <body>
+    <main></main>
+
+    <!-- ==================================================================
+         Avian Age: TE MANAWA — standalone museum installation.
+         An ambient top-down diorama; the parent engine's economy is stripped
+         (no currency, toolbar, win/lose; the plant goals are new design, not residue).
+         Driven from the touchscreen console in secondscreen/ over TeManawa_bus.js.
+         The play area is a letterboxed grid, adaptive by default (CONFIG.terrainFit).
+
+         See md/TEMANAWA_PLAN_V3.md for the design spine and phase status, and
+         md/TEMANAWA_BUILD_V3.md for architecture and budgets.
+         ================================================================== -->
+
+    <!-- Kiosk layer: watchdog, idle/attract, soft reset, error capture.
+         Loads first so its error handlers are armed before anything else. -->
+    <script src="TeManawa_kiosk.js"></script>
+
+    <!-- Ambience and effects -->
+    <script src="TeManawa_audio.js"></script>
+
+    <!-- Core systems -->
+    <script src="TeManawa_registry.js"></script>
+    <script src="TeManawa_spatial.js"></script>
+    <script src="TeManawa_simulation.js"></script>
+
+    <!-- Data definitions -->
+     <script src="TeManawa_plant_defs.js"></script>
+    <script src="TeManawa_species_data.js"></script>
+    <script src="TeManawa_entity_sprites.js"></script>
+
+    <!-- Geography skeleton (SVG-authored via tools/svg2geo.js). Optional; the
+         terrain reshapes its base noise around it. See md/TEMANAWA_GEOGRAPHY.md. -->
+    <script src="geo/manawatu.geo.js"></script>
+    <!-- The lower North Island at nine dates, 4 Ma → today (tools/island2geo.js from
+         research/palaeogeography/slices.json), for the island inset (TeManawa_island.js). -->
+    <script src="geo/island_maps.js"></script>
+
+    <!-- Terrain and seasons/climate -->
+    <script src="TeManawa_terrain.js"></script>
+    <!-- Plan-oblique 3/4 projection. Pure module (like climate.js); loads after
+         terrain so the sim/HUD/render can read it at runtime. -->
+    <script src="TeManawa_projection.js"></script>
+    <script src="TeManawa_seasons.js"></script>
+
+    <!-- Animated water overlay + its texture loader. SpriteStrips loads one strip
+         PNG per animation (md/TEMANAWA_BUILD_V3.md §2.4); WaterLayer stamps river
+         flow / eels / sea shimmer over the baked terrain each frame, reading
+         Projection + terrain.waterTypeAt(). atlas before water (water uses it). -->
+    <script src="TeManawa_atlas.js"></script>
+    <script src="TeManawa_water.js"></script>
+
+    <!-- Base classes -->
+    <script src="TeManawa_boid.js"></script>
+
+    <!-- Entities -->
+    <script src="TeManawa_moa.js"></script>
+    <!-- North Island goose (Cnemiornis): a moa-guild grazer — extends Moa, so it MUST
+         load after moa.js. Registered as a `moa`-type species; makes the cold phase busier. -->
+    <script src="TeManawa_goose.js"></script>
+    <!-- Mōho / North Island takahē (Porphyrio mantelli): another moa-guild grazer —
+         extends Moa (load after moa.js). Territorial rail; NOT the SI takahē. -->
+    <script src="TeManawa_takahe.js"></script>
+    <!-- North Island brown kiwi (Apteryx mantelli): the forest-floor bird — extends Moa
+         (load after moa.js). Warm-phase counterweight to the open-country grazers; its
+         quirk is soil-turning (a gentle regrowth warp where it forages). -->
+    <script src="TeManawa_kiwi.js"></script>
+    <!-- Finsch's duck (Chenonetta finschi): a moa-guild open-country grazer — extends Moa
+         (load after moa.js). A common, loosely-flocking grazing duck of the lowland flats. -->
+    <script src="TeManawa_finsch_duck.js"></script>
+    <script src="TeManawa_eagle.js"></script>
+    <!-- Kererū: the large-seed disperser (extends Boid; behave/update/render). Loads after
+         boid.js; disperses forest seedlings at runtime. md/archive/TEMANAWA_INTERACTION_HEALTH_PLAN.md §3 -->
+    <script src="TeManawa_kereru.js"></script>
+    <!-- Kōkako + huia: the other flighted forest birds. Both EXTEND Kereru (short-flight
+         frugivore loop, >50% less seed dispersal), so they MUST load after kereru.js.
+         Kōkako sing + hold territory; huia forage as male+female pairs. -->
+    <script src="TeManawa_kokako.js"></script>
+    <script src="TeManawa_huia.js"></script>
+    <!-- Tūī (Prosthemadera novaeseelandiae): a singing nectar-feeder. EXTENDS Kokako (reuses
+         the song/territory machinery), so it MUST load after kokako.js — but tuned as a strong,
+         wide-ranging flier, unlike the weak-flying kōkako/huia. -->
+    <script src="TeManawa_tui.js"></script>
+    <script src="TeManawa_egg.js"></script>
+    <script src="TeManawa_plant.js"></script>
+    <script src="TeManawa_placeable.js"></script>
+
+    <!-- Live fauna outline (prototype): border masks built at setup, BEFORE the atlas
+         packs (it packs each mask beside its sprite), drawn tinted over the creature. -->
+    <script src="TeManawa_outline.js"></script>
+
+    <!-- Runtime texture atlas: packs all loaded sprite PNGs (fauna, flora,
+         weather) into a few shared GPU pages at setup() and wraps image() so the
+         cast draws from them transparently. Must load after every sprite-holding
+         module above and before sketch.js (which calls SpriteAtlas.build()). -->
+    <script src="TeManawa_spriteatlas.js"></script>
+
+    <!-- WebGL entity-sprite layer — the DEFAULT renderer (?render=2d opts out). Draws the
+         sprite cast as batched textured quads from the atlas pages on a canvas stacked
+         between the terrain and the HUD; falls back to 2D when WebGL is missing, lost or
+         software-rendered. Needs the atlas, so load after it and before sketch.js. -->
+    <script src="TeManawa_glbatch.js"></script>
+
+    <!-- Deep time + parametric climate. Pure modules, no p5 dependency;
+         must load before the HUD, which renders from them. -->
+    <script src="TeManawa_climate.js"></script>
+    <script src="TeManawa_time.js"></script>
+
+    <!-- Plant goals: the visitor objective + the boost verdicts. Pure, no p5; must load
+         before the HUD (which renders its line) and the bus (which judges each boost). -->
+    <script src="TeManawa_goals.js"></script>
+
+    <!-- Installation HUD: deep-time timeline, five buttons, storm/ash FX.
+         Must load before TeManawa_UI.js, which reads InstallHUD.TOP_H. -->
+    <script src="TeManawa_hud.js"></script>
+
+    <!-- River names lettered along the channels, over the world and under the HUD. Reads
+         InstallHUD.labelKeepOut (so after hud.js); drawn from TeManawa_UI.js. -->
+    <script src="TeManawa_rivernames.js"></script>
+
+    <!-- The island inset: the lower North Island at a date, the sim's frame boxed on it, with one caption
+         (what the frame cannot show: no Cook Strait at 1 Ma, the land bridge to Nelson at the LGM).
+         Drawn by the intro/outro and the dev attract sequence, so before palaeo.js and attract.js. -->
+    <script src="TeManawa_island.js"></script>
+
+    <!-- The land before the window: the palaeogeography attract sequence (4 Ma → 1 Ma, land only,
+         the names of the time). Drives the terrain's own morph at pre-window dates; its own clock.
+         After rivernames.js (it letters through RiverNames' glyph cache and name hook) and hud.js
+         (the caption uses InstallHUD._blitText); before sketch.js, which branches on Palaeo.active.
+         See md/TEMANAWA_PALAEO_ATTRACT.md. -->
+    <script src="TeManawa_palaeo.js"></script>
+
+    <!-- The attract, the intro and the outro (replaces the land-before-the-window sequence on the wall,
+         which is now only the dev P key): the live 1 Ma land with no UI while idle; a press plays the
+         present-day map (TerrainGenerator.snapshotYear(0)) and an orientation, then the live land and
+         the UI; the end of the window plays the outro over the same map. After palaeo.js (it stands
+         down while the dev sequence runs) and before UI.js / sketch.js / bus.js, which call into it. -->
+    <script src="TeManawa_attract.js"></script>
+
+    <!-- The health milestones: full health fades to white and back to the thriving land with no UI for
+         15 s (a congratulations and the bird counts); 25 % does the same through black on a desaturated
+         land, with a warning. After goals.js + hud.js (colours, the climate line), after palaeo.js (it
+         stands down while the attract runs); before UI.js and sketch.js, which read Milestone.uiAlpha
+         and call its update/render, and bus.js, which swallows console intents while it plays. -->
+    <script src="TeManawa_milestone.js"></script>
+
+    <!-- Debug overlay (press D; the page needs ?dev=1, see Kiosk.keyAllowed) -->
+    <script src="TeManawa_debug.js"></script>
+
+    <!-- Plant sprite gallery (hold D 3 s) — full-screen sprite-scale debug view.
+         After debug.js: a short D tap is replayed to Debug; a hold toggles this. -->
+    <script src="TeManawa_plant_debug.js"></script>
+
+    <!-- UI host: notification strip, delegates the HUD to InstallHUD -->
+    <script src="TeManawa_UI.js"></script>
+
+    <!-- Level system -->
+    <script src="TeManawa_level_format.js"></script>
+
+    <!-- Level definition — the Manawatū scene -->
+    <script src="levels/level_temanawa_scaffold.js"></script>
+
+    <!-- Dev console tools (LOOK / GEN / DEV) — authoring only. Loads after
+         terrain.js so it can extend LOOK; see md/TEMANAWA_DEVTOOLS.md. -->
+    <script src="TeManawa_devtools.js"></script>
+
+    <!-- Main game (owns setup()/draw()) — must load last -->
+    <script src="TeManawa_sketch.js"></script>
+
+    <!-- Second-screen bus: AFTER sketch.js — it reaches for game/InstallHUD/DeepTime.
+         Guarded so the diorama runs identically with no console present. See
+         md/TEMANAWA_SECOND_SCREEN.md and secondscreen/. -->
+    <script src="TeManawa_bus.js"></script>
+  </body>
+</html>

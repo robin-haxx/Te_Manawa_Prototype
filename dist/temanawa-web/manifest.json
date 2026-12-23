@@ -1,0 +1,5425 @@
+{
+ "name": "Avian Age: Te Manawa",
+ "release": "1.0.0-rc.1",
+ "built": "2026-11-16T21:17:16.944Z",
+ "commit": "0765261262841ea0a13197253668783832c394d1",
+ "describe": "0765261-dirty",
+ "branch": "claude/sound-effects-bird-audio-52bb80",
+ "commitDate": "2026-11-17T10:11:34+13:00",
+ "dirty": true,
+ "configVersion": "0.3",
+ "platformHint": "win32",
+ "files": [
+  {
+   "path": "LICENSE",
+   "bytes": 1084,
+   "sha256": "841fda2130b4aa95e7081f04582b9448d86d7aa9686883f3eec04998b19e1a76"
+  },
+  {
+   "path": "OPERATOR_QUICKSTART.md",
+   "bytes": 5415,
+   "sha256": "93944bf6f16f4fe73d67aff21a335df211ac8cf86efaef1ca9845eab3759aaf6"
+  },
+  {
+   "path": "TeManawa_UI.js",
+   "bytes": 5904,
+   "sha256": "5a05874410dacb0ae280d81569878c940306f1fa05e4600ca2917e12d6a85acf"
+  },
+  {
+   "path": "TeManawa_atlas.js",
+   "bytes": 9917,
+   "sha256": "d09d4361b6f01e77cb88b9c4e47f8b8a99dc41793b74cedb998b37ce7fa71b35"
+  },
+  {
+   "path": "TeManawa_attract.js",
+   "bytes": 36217,
+   "sha256": "45519e47dc5aca274d3de486e92feb3c9aab16c48234267cf7a141db4b7dacda"
+  },
+  {
+   "path": "TeManawa_audio.js",
+   "bytes": 30301,
+   "sha256": "3f19ca0cb23aa57dcd729a96a812f86fe1301d948022aa743c39d6f1ccf6f57a"
+  },
+  {
+   "path": "TeManawa_boid.js",
+   "bytes": 26935,
+   "sha256": "2e2036236180efa2eaa170a083b985e85585fdc60528d229eee95c8fa370a703"
+  },
+  {
+   "path": "TeManawa_bus.js",
+   "bytes": 28053,
+   "sha256": "c3a0a95d746ac4627d2a291914d010a49a34cca4487cd84b6afe694a646ba5c3"
+  },
+  {
+   "path": "TeManawa_climate.js",
+   "bytes": 16891,
+   "sha256": "4de43c7c5c20e23fc79edaaa3a9df4f565157f316829242c46a5b2b767e258f7"
+  },
+  {
+   "path": "TeManawa_debug.js",
+   "bytes": 24518,
+   "sha256": "92cde0e0ac403f3378acecc5fb36a2dd4a1338f809ba053c2fb1fd2ac4d78b44"
+  },
+  {
+   "path": "TeManawa_devtools.js",
+   "bytes": 15395,
+   "sha256": "34b52f24f01fefd341d516967d485dcdcd3df574242a6ad044920b04100d4924"
+  },
+  {
+   "path": "TeManawa_eagle.js",
+   "bytes": 61716,
+   "sha256": "27397be5943249eff923a3111a4ee0bec9da3950ba610bdf88fac04c954967d0"
+  },
+  {
+   "path": "TeManawa_egg.js",
+   "bytes": 8583,
+   "sha256": "27b4da6183ffdefda7e5bf75ad6a3d36b64d6b473d3b56a5bf795e48a67d8ad7"
+  },
+  {
+   "path": "TeManawa_entity_sprites.js",
+   "bytes": 48577,
+   "sha256": "03111af44e31d7d2ec642e417a949ab7bd9fa9303a03166e7473e61349331c27"
+  },
+  {
+   "path": "TeManawa_finsch_duck.js",
+   "bytes": 8144,
+   "sha256": "4fcf26cc6d12fec15914fe5be4d09dd213dcefac21bb246c3ff1cdfeb94d1383"
+  },
+  {
+   "path": "TeManawa_glbatch.js",
+   "bytes": 27108,
+   "sha256": "5343ee5baac263ed9292e245a6b03dd14c2d14984a5b436305f763020452aab2"
+  },
+  {
+   "path": "TeManawa_goals.js",
+   "bytes": 66236,
+   "sha256": "438b1a232062526f5046e0f8a79c267e9c79c0d37ab45559b6b7df68853aeee6"
+  },
+  {
+   "path": "TeManawa_goose.js",
+   "bytes": 8008,
+   "sha256": "38b7e44ecfac17619b6cc1fe8db4dfea55bcf83c2d3e327995a78f5540ab019f"
+  },
+  {
+   "path": "TeManawa_hud.js",
+   "bytes": 131654,
+   "sha256": "da0e8602f8d212f32ff625e9ee5e6991fa1deae14be8a70a87d5505562c29d71"
+  },
+  {
+   "path": "TeManawa_huia.js",
+   "bytes": 7128,
+   "sha256": "1dedaa15703e8971a1092c66d1e2b8200f21a5ce6c3c056cd94918f7bf78856b"
+  },
+  {
+   "path": "TeManawa_island.js",
+   "bytes": 16165,
+   "sha256": "1bdaa95803fa9981bba82df4f5ff57a17296867bde59124660eebe3eea55e8e0"
+  },
+  {
+   "path": "TeManawa_kereru.js",
+   "bytes": 39565,
+   "sha256": "bf8e7d0857b7033d717e00ab9c3ee3177c50344b02eaf59fb62168a7b086380e"
+  },
+  {
+   "path": "TeManawa_kiosk.js",
+   "bytes": 21372,
+   "sha256": "159fe03c48c551935b6a82620f20dbad840f7c424b71b424903d6807e3dbe8b4"
+  },
+  {
+   "path": "TeManawa_kiwi.js",
+   "bytes": 10799,
+   "sha256": "78d6d1138c1ddbf64f85145abb3968b9ff1a65f70f70f08e4c8b65e7c31859cf"
+  },
+  {
+   "path": "TeManawa_kokako.js",
+   "bytes": 13630,
+   "sha256": "487322e143a6843de45fe38a421e255a434c2350a1410cd58c59375b1ebceb0f"
+  },
+  {
+   "path": "TeManawa_level_format.js",
+   "bytes": 7964,
+   "sha256": "d8f8ca5e9de95fa58c51821851f6a7a479277df02d1c258165e59f1ba44614e4"
+  },
+  {
+   "path": "TeManawa_milestone.js",
+   "bytes": 19988,
+   "sha256": "dc3a0b3e5684d04e15b6b22d349f2761e7c8ee21c20b476904ced330a2086e50"
+  },
+  {
+   "path": "TeManawa_moa.js",
+   "bytes": 77985,
+   "sha256": "733f92ecda4d594966ee833eaa221c61fc3c7545a22b510654de85f31ab4dab8"
+  },
+  {
+   "path": "TeManawa_outline.js",
+   "bytes": 13160,
+   "sha256": "a7111afb042953f5d63e87e35f7686c098313b991a80e8bf0734d3c5860157a9"
+  },
+  {
+   "path": "TeManawa_palaeo.js",
+   "bytes": 43613,
+   "sha256": "e4f6b1e6f773c0957083b6651834ba11165efee6c0318b12ea9368b37f160a4c"
+  },
+  {
+   "path": "TeManawa_placeable.js",
+   "bytes": 19513,
+   "sha256": "83e4735b6bdf46f5750e08c684d1eab001dcfb519d33d6f54f157943e4871c4a"
+  },
+  {
+   "path": "TeManawa_plant.js",
+   "bytes": 49201,
+   "sha256": "fb9b06080568d1139b495385cd6e8c79cc7261dfee16be1caaaaf4b89069048b"
+  },
+  {
+   "path": "TeManawa_plant_debug.js",
+   "bytes": 20549,
+   "sha256": "1b3395b3d42ce6cad720223bd7c0c1646ae62aa5421d02fc84024b09a657a4c4"
+  },
+  {
+   "path": "TeManawa_plant_defs.js",
+   "bytes": 9571,
+   "sha256": "420c80dbdd4f7f0a6e511da6fb6e55d4a30ab9d3234ae94c9c010efee95ff3d0"
+  },
+  {
+   "path": "TeManawa_projection.js",
+   "bytes": 8013,
+   "sha256": "2b6de90eff3581b9acd1f97f2344e603d0fe9311a23d09f84374a5b3c7777acb"
+  },
+  {
+   "path": "TeManawa_registry.js",
+   "bytes": 6072,
+   "sha256": "06ff57e5d52784ab32a3e9cd470b1c965b9dd5a55cbf2d99c3c24de7e9117c71"
+  },
+  {
+   "path": "TeManawa_rivernames.js",
+   "bytes": 32591,
+   "sha256": "404951de90f7e3574f3133422d6003d13f682d3f013fac2183b06b396fc6e890"
+  },
+  {
+   "path": "TeManawa_seasons.js",
+   "bytes": 14594,
+   "sha256": "f88194e2a800d2c3bd37b2302300479b16aa41e26b42a33178767a034a2b6826"
+  },
+  {
+   "path": "TeManawa_simulation.js",
+   "bytes": 159720,
+   "sha256": "ec987361410cc4109a2f8aa74e13b490054d82380df446e9f1e85aa4c8eda55f"
+  },
+  {
+   "path": "TeManawa_sketch.js",
+   "bytes": 143755,
+   "sha256": "f7ce5c49bef92ae6f6329ba140387467891dc4f1648f4a2317ff0d74ffbf5446"
+  },
+  {
+   "path": "TeManawa_spatial.js",
+   "bytes": 7024,
+   "sha256": "d13ae787f53b9f05e66c3a39dd0c58646fb7fc6f291d10ef8a3a5154403fcdeb"
+  },
+  {
+   "path": "TeManawa_species_data.js",
+   "bytes": 20355,
+   "sha256": "cb71dcdee5549505082134aa57f2992f67eee6bcc971061394adb84690d6704f"
+  },
+  {
+   "path": "TeManawa_spriteatlas.js",
+   "bytes": 15296,
+   "sha256": "18e97f98bd44e32edf53c51ebc04dd54a805757f2331de13ed448860e6736ea5"
+  },
+  {
+   "path": "TeManawa_takahe.js",
+   "bytes": 7727,
+   "sha256": "c53ccbd76f32a08ae6733c8b156db56a76d7ca9334922f9392928664e250c7dd"
+  },
+  {
+   "path": "TeManawa_terrain.js",
+   "bytes": 394787,
+   "sha256": "747f36c81c1bc32015255a275dc005f872a425e9175f9b3624cc925f3ea95332"
+  },
+  {
+   "path": "TeManawa_time.js",
+   "bytes": 30526,
+   "sha256": "b8b32623366f33981f065a767f318523b30828577889d30efa7f871f51050dd9"
+  },
+  {
+   "path": "TeManawa_tui.js",
+   "bytes": 7140,
+   "sha256": "b545a43620973ee659e97e0b0867e91aa63b225e9417d84ae18f0edef7e84147"
+  },
+  {
+   "path": "TeManawa_water.js",
+   "bytes": 39886,
+   "sha256": "37eca15671332f59f578370cdf05fc976e075dfda44a85a9487238007dce0d9d"
+  },
+  {
+   "path": "VERSION.txt",
+   "bytes": 465,
+   "sha256": "b0f38a45f40d36205b1676faedad7a67386704e5bd681f0a76798860ae1b23fb"
+  },
+  {
+   "path": "audio/CREDITS.md",
+   "bytes": 8692,
+   "sha256": "969d0969a7917e47a29ef40b2370820cde698aafa993288f1eab9e47a44f8f5f"
+  },
+  {
+   "path": "audio/birds/bird_duck_01.wav",
+   "bytes": 97066,
+   "sha256": "932682de0a8530f605722ec4589dbd3508c0b5539ef6956f09e4d77c06e2cf64"
+  },
+  {
+   "path": "audio/birds/bird_duck_02.wav",
+   "bytes": 132344,
+   "sha256": "0eca15bbd7c861668c867da12ae8da010d79cbce8edd42ac56896c5aa75c898f"
+  },
+  {
+   "path": "audio/birds/bird_duck_03.wav",
+   "bytes": 123524,
+   "sha256": "bc7cf065dbb8fc3f6b31619996a42ca117ecd1516aab998deaa383be22154761"
+  },
+  {
+   "path": "audio/birds/bird_duck_04.wav",
+   "bytes": 105884,
+   "sha256": "954a2b6b86b9e636b0020c9435cd7f2f5d2f4c4d2bbac875c757f4f239d99ef9"
+  },
+  {
+   "path": "audio/birds/bird_goose_01.wav",
+   "bytes": 282284,
+   "sha256": "36bd7be8783ab2a455815f445f6ef8cbea5cf1f8f030940db868f91bb18ffd64"
+  },
+  {
+   "path": "audio/birds/bird_goose_02.wav",
+   "bytes": 282284,
+   "sha256": "8c67395c224257665e2fa3abb41113fe9afcd852dbe5ab054fe5b25e66ec56f6"
+  },
+  {
+   "path": "audio/birds/bird_harrier_01.wav",
+   "bytes": 132344,
+   "sha256": "f2e05a25debca12e0b367295652addba4591e9985b32d4fadc5a288433c76aab"
+  },
+  {
+   "path": "audio/birds/bird_harrier_02.wav",
+   "bytes": 220544,
+   "sha256": "bc917d8e2060f2ffa7f969f5330343113c738edc06f66107bfb81a224aa1d57a"
+  },
+  {
+   "path": "audio/birds/bird_huia_01.wav",
+   "bytes": 185264,
+   "sha256": "f295906034fb7b78db614d8ae10c098a9da362c6ebada845d82f1e5a04d8863e"
+  },
+  {
+   "path": "audio/birds/bird_huia_02.wav",
+   "bytes": 149984,
+   "sha256": "fc46774adbe48cf9024e6c1f53da94adef46979a5fea81afad6330b089e18442"
+  },
+  {
+   "path": "audio/birds/bird_huia_03.wav",
+   "bytes": 194086,
+   "sha256": "b681e09b40079a5a2ea32dbf0808e74dadfd8909d4cc18fbbb42e42521a5d24c"
+  },
+  {
+   "path": "audio/birds/bird_huia_04.wav",
+   "bytes": 141164,
+   "sha256": "49f83b3552502f716dc87ea955cd8cd4badfbb2631c549005ce7ed354c4bb09a"
+  },
+  {
+   "path": "audio/birds/bird_kereru_01.wav",
+   "bytes": 264644,
+   "sha256": "85fa01224976cc1137e5289cf86cb811befad4ecb5e9f5fee1c1d6d6e411e263"
+  },
+  {
+   "path": "audio/birds/bird_kiwi_female_01.wav",
+   "bytes": 546884,
+   "sha256": "52e3377ca456447db34849ba4882942f7ab6b6aec60479f202d97624d7766c9c"
+  },
+  {
+   "path": "audio/birds/bird_kiwi_male_01.wav",
+   "bytes": 573344,
+   "sha256": "e354cc92499da66986efaf6ad380396ab88dc8de664b65db4d480ac89e4b043e"
+  },
+  {
+   "path": "audio/birds/bird_kokako_01.wav",
+   "bytes": 264644,
+   "sha256": "2809d6061b7673561cd23d719cf9ff38a958abb8f6b0788d048bb00084584baf"
+  },
+  {
+   "path": "audio/birds/bird_kokako_02.wav",
+   "bytes": 255824,
+   "sha256": "ce36559f9de47ab32f25db68b54492de7b4cc0d7bca3304a116bf7d21338f534"
+  },
+  {
+   "path": "audio/birds/bird_kokako_03.wav",
+   "bytes": 185264,
+   "sha256": "20a4dc3065d55cfc0eda820982613ae74c28ec2e85471bdd1478ed83d359dbb4"
+  },
+  {
+   "path": "audio/birds/bird_moa_01.wav",
+   "bytes": 202904,
+   "sha256": "bd07ecf65dad59252537c089b0778607d38429634d9ab1ec89c097013b3a4b1a"
+  },
+  {
+   "path": "audio/birds/bird_moa_02.wav",
+   "bytes": 273464,
+   "sha256": "4a89a25745e5222ca803c0b42b6cbc875610e3995e5617ff1fa35589cf3d0afb"
+  },
+  {
+   "path": "audio/birds/bird_moa_03.wav",
+   "bytes": 229364,
+   "sha256": "35987f245b84b45214fb83a7d912bea70305365b09555b355bd6f5b40dea6834"
+  },
+  {
+   "path": "audio/birds/bird_takahe_01.wav",
+   "bytes": 238186,
+   "sha256": "adf915305cebf6d1468b05ca93ddfeb6af711fcd22772807448e2740095503fd"
+  },
+  {
+   "path": "audio/birds/bird_takahe_02.wav",
+   "bytes": 317564,
+   "sha256": "4aa7fb824b162252baf4b0060fc5438a4d0a5cf36bd266ec9e18a5b5d5edd71f"
+  },
+  {
+   "path": "audio/birds/bird_tui_01.wav",
+   "bytes": 476326,
+   "sha256": "4747dc6c73834e5723090988882a1bece1a4058e158db949621e32f06f2fbfdf"
+  },
+  {
+   "path": "audio/birds/bird_tui_02.wav",
+   "bytes": 255824,
+   "sha256": "407803a9b4e06a29f51d3f3574205613e8db5175f84558f31ab501c507b1f0a4"
+  },
+  {
+   "path": "audio/birds/bird_tui_03.wav",
+   "bytes": 264644,
+   "sha256": "59577a5d5e15f75ade0ac1f44cad05812e5e8bdb9b7a32867b0fec985895e9c1"
+  },
+  {
+   "path": "audio/birds/bird_tui_04.wav",
+   "bytes": 220544,
+   "sha256": "93e1447b8e98415d435093493fd1a7c2d19bf0aadd9d5c7ad125cfb314ef7024"
+  },
+  {
+   "path": "audio/sfx/sfx_eruption_01.wav",
+   "bytes": 550444,
+   "sha256": "0e712a040fc441ace0ad784c92c743cbe7f2ee2a0d40408476a6d6ba16f6702c"
+  },
+  {
+   "path": "audio/sfx/sfx_rain_loop.wav",
+   "bytes": 512044,
+   "sha256": "b3c6fa4c92febc1459ffafe248af0594855242640eccba5cd07dc4571b6b3b63"
+  },
+  {
+   "path": "audio/sfx/sfx_rumble_loop.wav",
+   "bytes": 308744,
+   "sha256": "71d0fdc4a21bb7d5c54e250216ad3e0139f1b29d416e50ebeb924507c7a2c1c9"
+  },
+  {
+   "path": "audio/sfx/sfx_rustle_01.wav",
+   "bytes": 194086,
+   "sha256": "d7444bab3a2270b973ba2f1e40d5c95e22e83374b6edc20f1ee8011cead555a6"
+  },
+  {
+   "path": "audio/sfx/sfx_rustle_02.wav",
+   "bytes": 92654,
+   "sha256": "785e28813c607b10bee9797cff716e22816c8d157249f031b55ef6194a957a93"
+  },
+  {
+   "path": "audio/sfx/sfx_rustle_03.wav",
+   "bytes": 88244,
+   "sha256": "3a8ddf7fe2d2e411144585a63c27efacc1b8fbe6947b1d138faad2551d831c39"
+  },
+  {
+   "path": "audio/sfx/sfx_thunder_01.wav",
+   "bytes": 512044,
+   "sha256": "a80313dcee00b3ed2648ebc592d1993b6c125087e03ed7927d7082d525ca6d79"
+  },
+  {
+   "path": "audio/sfx/sfx_thunder_02.wav",
+   "bytes": 460844,
+   "sha256": "c4360b6520c58345bdc6429b783d386863da32bf0607bfeef64e4b3f631b9755"
+  },
+  {
+   "path": "audio/sfx/sfx_thunder_03.wav",
+   "bytes": 265644,
+   "sha256": "951c90a8984ae014617dc5777f17aadbfd2b39e7d56b5aa2ef4c099727bd1306"
+  },
+  {
+   "path": "audio/sfx/sfx_thunder_far_01.wav",
+   "bytes": 460844,
+   "sha256": "fd1025ad55d6b69d5741b6bbc4924d3115baa729845214f6507de03fb176f89a"
+  },
+  {
+   "path": "audio/sfx/sfx_whoosh_deep.wav",
+   "bytes": 108844,
+   "sha256": "c566e825c6eb5467073d0106df7af1a8f3324149a4ba8b884900974f2ba02363"
+  },
+  {
+   "path": "audio/sfx/sfx_whoosh_long.wav",
+   "bytes": 153644,
+   "sha256": "5a0be4d5c45d785e673c1c30974558aad6cb744d1af79f5be80c647cc083fca7"
+  },
+  {
+   "path": "audio/sfx/sfx_wind_a.wav",
+   "bytes": 422444,
+   "sha256": "60c511bcdf43c4da049555cab26db16f4bdd43f3934b2001a8a07717d659f99e"
+  },
+  {
+   "path": "audio/sfx/sfx_wind_b.wav",
+   "bytes": 332844,
+   "sha256": "eead0e16aa1c322c7cf23d4ae3fba04fd1f08f6f4a6b44a49f16abdf39bb479a"
+  },
+  {
+   "path": "audio/sfx/sfx_wingflap_01.wav",
+   "bytes": 114704,
+   "sha256": "51d6982acbd9ddebc751873b8d110dc3256c21bc494afa5704ccd54385cbd820"
+  },
+  {
+   "path": "audio/ui/ui_note.wav",
+   "bytes": 158804,
+   "sha256": "abfef507ce419bb394db289036712971e6131be065eb06369c0632681fb287c8"
+  },
+  {
+   "path": "audio/ui/ui_tick.wav",
+   "bytes": 19448,
+   "sha256": "182896315c06b527849621b4c62e3270a159efbdb85aeb23dd8d4158970357dd"
+  },
+  {
+   "path": "geo/island_maps.js",
+   "bytes": 55293,
+   "sha256": "4a53b3d11ea048841033689d3b4ed64445775a648e903cd878b0cd579e469283"
+  },
+  {
+   "path": "geo/manawatu.geo.js",
+   "bytes": 3446,
+   "sha256": "b1e97863158bfa80ffc79c283a9cde510ff908a0da8d95d860483728a5ceef81"
+  },
+  {
+   "path": "index.html",
+   "bytes": 10934,
+   "sha256": "9bd99ddbef36e8be8e465bfa9eaedcc4339a28a3da869ab4a36b1d95f4544246"
+  },
+  {
+   "path": "levels/level_temanawa_scaffold.js",
+   "bytes": 47115,
+   "sha256": "9c6d42669da23d2447f6f5e9d70fde5c658d460dd00d8b1275f6844c6327a253"
+  },
+  {
+   "path": "p5.min.js",
+   "bytes": 1426076,
+   "sha256": "4cc70132a7339863afae0d7a104ac75cdf4f0543829a8938ad44840c58f7a8a6"
+  },
+  {
+   "path": "p5.sound.min.js",
+   "bytes": 200066,
+   "sha256": "53b7c5243c249f47462dfcfcf6ab229c3dabf23ac900f3ecaa26a39e8488bfe2"
+  },
+  {
+   "path": "secondscreen/README.md",
+   "bytes": 5304,
+   "sha256": "9e7ad8b88352c76d1b834c35bcf01659984cbf2790e3f6c59a9cd45811ac70e5"
+  },
+  {
+   "path": "secondscreen/app.js",
+   "bytes": 42872,
+   "sha256": "62e99b39ff0d8bd27e33fb2310a4ddca67d11005a2a00d3b5927fd1f2fce49e1"
+  },
+  {
+   "path": "secondscreen/assets/Background_Base.png",
+   "bytes": 2537117,
+   "sha256": "b2f06a9a1601667f6e04c9c45c58fecdc6cec39dc3602d770c437281e6e7a4f4"
+  },
+  {
+   "path": "secondscreen/assets/README.md",
+   "bytes": 1090,
+   "sha256": "bae2d5fc95c93877d3ec7d270084b68ead24b0fbdbe5a710e0ea6f279abd29d5"
+  },
+  {
+   "path": "secondscreen/assets/hand.png",
+   "bytes": 38476,
+   "sha256": "20141fb56b1a398792c5784c80ed13f8a311173cea118451ffa26557d6262edf"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Beech_Sprite_00001.png",
+   "bytes": 360059,
+   "sha256": "2b494ba227c072ef47942c0e46eb740f6f7d8d68877ca3ff88da224b20eef3a2"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/CabbageTree_Sprite_00001.png",
+   "bytes": 165725,
+   "sha256": "899049fa24232d76261f6f08142d01e617105ac5b01f072c91b8222bc45b6ead"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Coprosma_Sprite_00001.png",
+   "bytes": 116650,
+   "sha256": "db408912d72f6b0fa19246c82671c5a100a287476c5ffce59c4992891583a6df"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Dracophyllum_Sprite_00001.png",
+   "bytes": 211702,
+   "sha256": "742299ba0a44914a54d7501c4054155329422721c1242843ba39283c01944667"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Flax_Mature.png",
+   "bytes": 128063,
+   "sha256": "8bc794cecc1dfd17e4b8346d61b1009c255095b4793ba02bd541c85d1844f0ab"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Flax_Size_01.png",
+   "bytes": 80166,
+   "sha256": "f287319413eceeaab1d4a28e37309ffb6e07a78e887030eced43ca1af93cad30"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Kahikatea_Size_02.png",
+   "bytes": 457819,
+   "sha256": "bf0bac202763e8631e907860b6d0e0226d8373525fe3c9a407123744a33aaf50"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Kowhai_Size_02.png",
+   "bytes": 187794,
+   "sha256": "2f628032f8b76fdd1ca6320bff7b8817bc77a20877b9a57423dfa632f62b346c"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Manuka_Sprite_00003.png",
+   "bytes": 176847,
+   "sha256": "acb0a54580f96cf916ee402f9ec54df9553b5674a6b74aeb31218ea094a4c3a9"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Nikau_Size_02.png",
+   "bytes": 104070,
+   "sha256": "050b329315ca805575fa60ff956385a72f887980abf441a1e62ad736c8030063"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Tawa_Sprite_00001.png",
+   "bytes": 302388,
+   "sha256": "f8f854fd516d52f61cd5e192d3665f30303c87f5b26d441bc9a179058fdece49"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Totara_Mature.png",
+   "bytes": 278503,
+   "sha256": "5598fa234080a6e3a506049925c35f7779da4258bfcf3d0afeec197ac06acfd6"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/TreeFern_Sprite_00001.png",
+   "bytes": 115828,
+   "sha256": "5541bf1e3f493b28cb8c453dc319be656c46464f7178e4e4da4080d8ee049dae"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Tussocks_Sprite_00001.png",
+   "bytes": 75495,
+   "sha256": "d6150d7a501b1fe005047baf3aebf618973b5e435fd3d3743e09ee637ef4b75e"
+  },
+  {
+   "path": "secondscreen/assets/plants_outlined/Tussocks_Sprite_00004.png",
+   "bytes": 73522,
+   "sha256": "47174b7ead35e62f3895cf34319608b628b26e5d0058f28318e9bb0940cbe2ab"
+  },
+  {
+   "path": "secondscreen/bus.js",
+   "bytes": 2842,
+   "sha256": "8b26da7e6177efd4ae73df482bdedf3ef097459102a032ae3d71307c12559932"
+  },
+  {
+   "path": "secondscreen/encyclopedia.js",
+   "bytes": 38252,
+   "sha256": "27499a1e5b6d2f119db37bd7451bce21d1efe6674310b23c7fff57c974d5b78a"
+  },
+  {
+   "path": "secondscreen/index.html",
+   "bytes": 6069,
+   "sha256": "7f973f3dbb99700383bff703db9dd392695440a33f152a60ce6b7ff806a053f2"
+  },
+  {
+   "path": "secondscreen/input.js",
+   "bytes": 7386,
+   "sha256": "92c83c1173e88fc9e8fad984c9eb4ba7cbe6d6b932b97fbc84633f56b0d466f3"
+  },
+  {
+   "path": "secondscreen/kiosk.js",
+   "bytes": 3429,
+   "sha256": "8fca5d6c84ece27a55c06c471872bbdb5108badd6ca02b67fdbc811e3c4e8dfe"
+  },
+  {
+   "path": "secondscreen/secondscreen.css",
+   "bytes": 21687,
+   "sha256": "ac8a697bd996af48fc4b2862b4f7bdfbc7f5a3c5a6a7dc8edb0581818ccc042c"
+  },
+  {
+   "path": "sprites/Beech/Beech_Grow_01.png",
+   "bytes": 39455,
+   "sha256": "a1f340dcb8431a7dbb1a6db13f6981b0bb8d952f76e70b002bb6ebab2ec4f06c"
+  },
+  {
+   "path": "sprites/Beech/Beech_Grow_02.png",
+   "bytes": 117308,
+   "sha256": "beff9acadc1e35e2bac7fe53245f8c3a0c76bf18edd263c76a33f67f5d73a39d"
+  },
+  {
+   "path": "sprites/Beech/Beech_Sprite_00001.png",
+   "bytes": 318042,
+   "sha256": "f462ba5c1397f072ce6aa0a3a53430b3cdd912bf9fef6e647bf68b7e4ebce191"
+  },
+  {
+   "path": "sprites/Beech/Beech_Sprite_00002.png",
+   "bytes": 247977,
+   "sha256": "11a4d1978046f25128244854152b9ad6df23261dd39817cbc3bd143d34a28130"
+  },
+  {
+   "path": "sprites/Beech/Beech_Sprite_00003.png",
+   "bytes": 199149,
+   "sha256": "1a9bafe99a25a409f08e4338648f87eefa4e32953db93c34e1928ec94c86e2e2"
+  },
+  {
+   "path": "sprites/CabbageTree/CabbageTree_Growing_01.png",
+   "bytes": 60266,
+   "sha256": "89f3e843a640978c4f7c36d11806d420def704aeb7c55754d5d993d3d43daf0d"
+  },
+  {
+   "path": "sprites/CabbageTree/CabbageTree_Growing_02.png",
+   "bytes": 26035,
+   "sha256": "d148617215cadf9bd594f07bc6e9414e3e079ff7609083ddd4909c056f8d8853"
+  },
+  {
+   "path": "sprites/CabbageTree/CabbageTree_Sprite_00001.png",
+   "bytes": 144852,
+   "sha256": "5bd79c73f9ea3f65ecd43e882a38e99c0f02fb30c4519bc24d3c0b116c9457bd"
+  },
+  {
+   "path": "sprites/CabbageTree/CabbageTree_Sprite_00002.png",
+   "bytes": 113248,
+   "sha256": "b4b387afe8d611efaad24c8831b1a7cb347fe193ae992b47320bdba4fd8ed77c"
+  },
+  {
+   "path": "sprites/Dracophyllum/Dracophyllum_Grow_01.png",
+   "bytes": 32068,
+   "sha256": "d8e685d2de5926b8eed0055dabed7e533b6a391fa27336cf639215dc925682c0"
+  },
+  {
+   "path": "sprites/Dracophyllum/Dracophyllum_Sprite_00001.png",
+   "bytes": 178178,
+   "sha256": "2a126f91c25cad0819a0d801c7547d4ae23af90f5441d78eccb8a87ff7b69275"
+  },
+  {
+   "path": "sprites/Dracophyllum/Dracophyllum_Sprite_00002.png",
+   "bytes": 121147,
+   "sha256": "213c717ef4de2ce6c5cb4a57536b1a9d39a67cced602d0401ab0248f2893edb7"
+  },
+  {
+   "path": "sprites/Dracophyllum/Dracophyllum_Sprite_00003.png",
+   "bytes": 119239,
+   "sha256": "94a0ba676bd7b0a123afc832dbb01345981bd463c30d755728f4e91f5ec7edb7"
+  },
+  {
+   "path": "sprites/Egg_Sprite.png",
+   "bytes": 60828,
+   "sha256": "bbfb793da3ed2e493632509d975321e4925a60aef9b2152f48fcba90fa274c3b"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00000.png",
+   "bytes": 3857,
+   "sha256": "c242f6370b2acea4202ab89683078f6eea49e6fc505066c1fc679af2d468d113"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00001.png",
+   "bytes": 3803,
+   "sha256": "8b8490213f58a7b6654f173be3db31565c0c8e404c9acba538523b3b730891d5"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00002.png",
+   "bytes": 3495,
+   "sha256": "4509b47bd06abf63080e273ce74957ded60381e2f6ce760d858f74eea51bcf66"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00003.png",
+   "bytes": 4074,
+   "sha256": "ef3afe0f83195ceb416dd2abe06ce499ae5c8c92b7d0a1814fb3f2f0ccb70d89"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00004.png",
+   "bytes": 4291,
+   "sha256": "8624cbc4b9607b9224a5758baf05f6dba1140de8587dc98e02eb74a6cc256d2c"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00005.png",
+   "bytes": 4435,
+   "sha256": "69651d9baf27ae5d91cfb666978e1e36e6d7e1729edb07b8cfc3e3c2064d030d"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00006.png",
+   "bytes": 4322,
+   "sha256": "8c255d09794af0d3eaf41c1398cc4a0f657267edb980e905a3cb92942ab8ba13"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00007.png",
+   "bytes": 4077,
+   "sha256": "eef84f791e64d1fbed771685a322c593f0b7a2511675a6181bc1f9c29a437415"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00008.png",
+   "bytes": 3697,
+   "sha256": "732c2498e7a40188df972e3b2a11dc30c0a2ab5ae52a34049d1235668d66a8fb"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00009.png",
+   "bytes": 3644,
+   "sha256": "4daeb67bd39c8d8a470a618ed39cef0659ef3ead2cd3d88526bbbc194e2356e6"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 1/River1_Flowing_00010.png",
+   "bytes": 3857,
+   "sha256": "c242f6370b2acea4202ab89683078f6eea49e6fc505066c1fc679af2d468d113"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00000.png",
+   "bytes": 5862,
+   "sha256": "bfd65b20915486e801729b15fcee85e979e7c3dcd2e2bec9b3c8471d2368225a"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00001.png",
+   "bytes": 5574,
+   "sha256": "d158e1a3a17ccb14702cc502ef1b853517514f224f3608d1dc5d1d432dd35fe4"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00002.png",
+   "bytes": 4760,
+   "sha256": "dc4fb6720130333e584f31940bf9efc9d1cdb05e2382e8dd96e1ad062cf7965a"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00003.png",
+   "bytes": 5516,
+   "sha256": "e53546d9475f78b8d62a83dd2ef9bae0cf367d87c3c4e82fb78f42c6f449811e"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00004.png",
+   "bytes": 5908,
+   "sha256": "7aac92635d8ee9e6ab9cd77207d12bbe66e52f6d7de1d1b545a1841c4149b514"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00005.png",
+   "bytes": 6030,
+   "sha256": "46d5d60794a96c04fd3d81320fa4e37ffab51e05b1d7a23d411d97a8375e6b15"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00006.png",
+   "bytes": 5868,
+   "sha256": "4a9601691f39576b2f9dfc1e468da3db74e13e019d145d8f42262033937585b3"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00007.png",
+   "bytes": 5370,
+   "sha256": "ee47253fd6d5dfaffcfe321dfd55026eec24b67523db960f4e1c92f8dec26355"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00008.png",
+   "bytes": 4823,
+   "sha256": "897b8d138b67373f93bded8c095b56c1ccbad2b29be0abcbd9e8b0cacf323226"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00009.png",
+   "bytes": 5599,
+   "sha256": "678399d87583e4717d1abb6e0f10c8f38e308e9c843f00809f1e8d9fa64fed68"
+  },
+  {
+   "path": "sprites/Environmental/Currents/Flowing 2/River2_Flowing_00010.png",
+   "bytes": 5862,
+   "sha256": "bfd65b20915486e801729b15fcee85e979e7c3dcd2e2bec9b3c8471d2368225a"
+  },
+  {
+   "path": "sprites/Environmental/Eels_Swimming.png",
+   "bytes": 23711,
+   "sha256": "3dfcfd44dc9d5d6f2c0cc87c9f8bc817f81370ae5c7b958a4c83eee809012247"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00000.png",
+   "bytes": 25400,
+   "sha256": "bf9d08ba0476ebcae86ad6762cdb815cf1a7d4261cca7518f90bb925de9fd2e6"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00001.png",
+   "bytes": 26329,
+   "sha256": "0133ae4a03fc33db54f3fd238d2d3afb10945bcf2e7496aafa4867c3ea858a45"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00002.png",
+   "bytes": 26458,
+   "sha256": "0423d5d559372cce63bbfc6487bbcb73aeaa0e1a7b1a0092380964753395d1ca"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00003.png",
+   "bytes": 26098,
+   "sha256": "34ad81856c42e3db22120da437e1f87941aec7ee13763e377a39b271d6e895cf"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00004.png",
+   "bytes": 26200,
+   "sha256": "a6ae76382e339ff233214b35ce8c20afce38f098a3b66178e72858933a2cc51b"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00005.png",
+   "bytes": 26546,
+   "sha256": "ec70a1577fe1320fb399c56282b02767731e9a55012bc410e6c811f29214a035"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00006.png",
+   "bytes": 26412,
+   "sha256": "53c5ed6007ea650a0b829f50c78322a923ed554ff1c7cd0d2b47f25c5b9ed714"
+  },
+  {
+   "path": "sprites/Environmental/Fish/Swimming/Fish_Swimming_00007.png",
+   "bytes": 26359,
+   "sha256": "3c05528ceed548f838f1cf0d1bcf92fc7035baff7e085aa7ad4f64f85652f28f"
+  },
+  {
+   "path": "sprites/Environmental/GlacialChill_Blowing.png",
+   "bytes": 13863,
+   "sha256": "4833e54602ff27ff13c4313b2d12201cfa2f9fc4b53f16f1af397dc437bd716c"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00000.png",
+   "bytes": 3857,
+   "sha256": "c242f6370b2acea4202ab89683078f6eea49e6fc505066c1fc679af2d468d113"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00001.png",
+   "bytes": 3803,
+   "sha256": "8b8490213f58a7b6654f173be3db31565c0c8e404c9acba538523b3b730891d5"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00002.png",
+   "bytes": 3495,
+   "sha256": "4509b47bd06abf63080e273ce74957ded60381e2f6ce760d858f74eea51bcf66"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00003.png",
+   "bytes": 4074,
+   "sha256": "ef3afe0f83195ceb416dd2abe06ce499ae5c8c92b7d0a1814fb3f2f0ccb70d89"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00004.png",
+   "bytes": 4291,
+   "sha256": "8624cbc4b9607b9224a5758baf05f6dba1140de8587dc98e02eb74a6cc256d2c"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00005.png",
+   "bytes": 4435,
+   "sha256": "69651d9baf27ae5d91cfb666978e1e36e6d7e1729edb07b8cfc3e3c2064d030d"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00006.png",
+   "bytes": 4322,
+   "sha256": "8c255d09794af0d3eaf41c1398cc4a0f657267edb980e905a3cb92942ab8ba13"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00007.png",
+   "bytes": 4077,
+   "sha256": "eef84f791e64d1fbed771685a322c593f0b7a2511675a6181bc1f9c29a437415"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00008.png",
+   "bytes": 3697,
+   "sha256": "732c2498e7a40188df972e3b2a11dc30c0a2ab5ae52a34049d1235668d66a8fb"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00009.png",
+   "bytes": 3644,
+   "sha256": "4daeb67bd39c8d8a470a618ed39cef0659ef3ead2cd3d88526bbbc194e2356e6"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 1/River1_Flowing_00010.png",
+   "bytes": 3857,
+   "sha256": "c242f6370b2acea4202ab89683078f6eea49e6fc505066c1fc679af2d468d113"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00000.png",
+   "bytes": 5862,
+   "sha256": "bfd65b20915486e801729b15fcee85e979e7c3dcd2e2bec9b3c8471d2368225a"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00001.png",
+   "bytes": 5574,
+   "sha256": "d158e1a3a17ccb14702cc502ef1b853517514f224f3608d1dc5d1d432dd35fe4"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00002.png",
+   "bytes": 4760,
+   "sha256": "dc4fb6720130333e584f31940bf9efc9d1cdb05e2382e8dd96e1ad062cf7965a"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00003.png",
+   "bytes": 5516,
+   "sha256": "e53546d9475f78b8d62a83dd2ef9bae0cf367d87c3c4e82fb78f42c6f449811e"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00004.png",
+   "bytes": 5908,
+   "sha256": "7aac92635d8ee9e6ab9cd77207d12bbe66e52f6d7de1d1b545a1841c4149b514"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00005.png",
+   "bytes": 6030,
+   "sha256": "46d5d60794a96c04fd3d81320fa4e37ffab51e05b1d7a23d411d97a8375e6b15"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00006.png",
+   "bytes": 5868,
+   "sha256": "4a9601691f39576b2f9dfc1e468da3db74e13e019d145d8f42262033937585b3"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00007.png",
+   "bytes": 5370,
+   "sha256": "ee47253fd6d5dfaffcfe321dfd55026eec24b67523db960f4e1c92f8dec26355"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00008.png",
+   "bytes": 4823,
+   "sha256": "897b8d138b67373f93bded8c095b56c1ccbad2b29be0abcbd9e8b0cacf323226"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00009.png",
+   "bytes": 5599,
+   "sha256": "678399d87583e4717d1abb6e0f10c8f38e308e9c843f00809f1e8d9fa64fed68"
+  },
+  {
+   "path": "sprites/Environmental/River/Flowing 2/River2_Flowing_00010.png",
+   "bytes": 5862,
+   "sha256": "bfd65b20915486e801729b15fcee85e979e7c3dcd2e2bec9b3c8471d2368225a"
+  },
+  {
+   "path": "sprites/Environmental/RiverFlow_Flowing_00001.png",
+   "bytes": 6962,
+   "sha256": "4b84055a9533142d6842c6808c0209973166c284a0f8892557778a4cb85918d1"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00000.png",
+   "bytes": 88258,
+   "sha256": "b61bd156753304efb32db6b66ddb8d64c6b74e4feb97b4b283c211f1324478b7"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00001.png",
+   "bytes": 88865,
+   "sha256": "dab46dd305a156f848f9cabe1f2c19ff693ac7d1e48966561bab6c4bac3ddbe7"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00002.png",
+   "bytes": 89551,
+   "sha256": "be7c85583e7ac408d0689dc3e8292538398109a885be2a2d5d48cb5c8df57a80"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00003.png",
+   "bytes": 89790,
+   "sha256": "8b8f4251c0bb93b47bb491bda7d67f52bee746142938965e53c867564bb15258"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00004.png",
+   "bytes": 89397,
+   "sha256": "9a5b0a6601c5e247c28c3119c44657b9cd22c698e9c9c3acf9f14cd7ca8d6ac9"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00005.png",
+   "bytes": 89757,
+   "sha256": "86f27441271bbb2e4edda056db33e9d5c53aa59ea1343e4758b3ddf6a7cbded0"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00006.png",
+   "bytes": 89925,
+   "sha256": "f79bbd06a11dde1484c823bd03dd97b10520de17b91230612f8bb44bbe1626c0"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00007.png",
+   "bytes": 90234,
+   "sha256": "bd5de9c335deeba06233b3e74c6251125c56c1cacfe28946dc1852dbcd391380"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00008.png",
+   "bytes": 89793,
+   "sha256": "bbbeb27c35057005aeda46f8c8cb85ee350ed3db0d79fbc062bdddce0b565bf2"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00009.png",
+   "bytes": 90038,
+   "sha256": "bc6aef7ea9746ad4bb2b77428959d8c42a1eb2093a6631bef0bf42339173e109"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00010.png",
+   "bytes": 89814,
+   "sha256": "7945cc841aaa1165c1ec9c16367c6206d6abcc7b24933f651d8ecc90283aa4ee"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00011.png",
+   "bytes": 88831,
+   "sha256": "b7a42065b21d836e01da317e657cfd68940072814ce41f0c1b8bf2926bdf1366"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 1/Storm1_Idle_00012.png",
+   "bytes": 88258,
+   "sha256": "b61bd156753304efb32db6b66ddb8d64c6b74e4feb97b4b283c211f1324478b7"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00000.png",
+   "bytes": 42893,
+   "sha256": "756c4cf203df30c13cdd3fec6b2e1235b20cf0d8ce8b65f10c9582e91edacc19"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00001.png",
+   "bytes": 43479,
+   "sha256": "65d1a0718b1a94fdb03ea68d37cb05fc3b03354e631dbba44ce07d92980c44da"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00002.png",
+   "bytes": 43546,
+   "sha256": "c8a30a79af540d0e85d94e60b1d5a13278e861adacf12588e27e29464331bae4"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00003.png",
+   "bytes": 43763,
+   "sha256": "7c6dce364ee501fa8a28bfc8d9c31bd747db2fb561a4d62da7bb136f15a6ecb3"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00004.png",
+   "bytes": 44072,
+   "sha256": "dbfddcf2d8d52db2add0a987b55b288d58e151d1eb19602247ebcdc13ad52a03"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00005.png",
+   "bytes": 44241,
+   "sha256": "204112b07660fceb570dc8f89df7464ed2a1838c048f5fede7983ad6b3a56d17"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00006.png",
+   "bytes": 44335,
+   "sha256": "35cec38d39cdaad55ec209afe133bf5e82fe7428d1bbda85c4308b76de7821df"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00007.png",
+   "bytes": 43926,
+   "sha256": "1c041c501501247341c1e03fc75e1c5c6fc1549378641906db0a347adf46a9b1"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00008.png",
+   "bytes": 43783,
+   "sha256": "6d759ccacc85515edfa2fada9c772f059ec83d45afb68ed99fb377682c51cf5c"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00009.png",
+   "bytes": 43765,
+   "sha256": "06045a32c1f2e469c74b4bb04adfa15546ec81d4533a8527a47e1eec491f9c10"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00010.png",
+   "bytes": 43722,
+   "sha256": "f69fd3e845523a32ed90568f9d05a7a33e7941e1110bb7d89333eaaee4e18283"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00011.png",
+   "bytes": 43287,
+   "sha256": "1600bb807b0bd748251617d0886d98adf432d3819e5461e550e3c607d282e697"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 2/Storm2_Idle_00012.png",
+   "bytes": 42893,
+   "sha256": "756c4cf203df30c13cdd3fec6b2e1235b20cf0d8ce8b65f10c9582e91edacc19"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00000.png",
+   "bytes": 36858,
+   "sha256": "8576fc506f6d8bedf7da54f43752a02974ab894a5440a6cb18b8bc51920f71e1"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00001.png",
+   "bytes": 37170,
+   "sha256": "5de92bd734a5fd3cd3064cf1645766699204caace0e0c3853e80e78270251e62"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00002.png",
+   "bytes": 37203,
+   "sha256": "a86c41e68d5a3fe4d4584917132e096159eab97bf309d27e8fb602e551952623"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00003.png",
+   "bytes": 37192,
+   "sha256": "2dd327d658fdf5fbcf3f00e1264c4fd17a2fcc71c92feaecf38a669d761208c1"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00004.png",
+   "bytes": 36791,
+   "sha256": "a62303c7bdec800461574f41de05b38e1b93558b612526f11d9a0eae9c5355cd"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00005.png",
+   "bytes": 37190,
+   "sha256": "09f54d8648008eab2886421e3397c4f82c7d95617f6a5918eedb4b0e92b0f027"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00006.png",
+   "bytes": 36880,
+   "sha256": "df864ebf29da6a3a2563434aa8e6593056b75e2777628e9ee43407e9cd426ead"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00007.png",
+   "bytes": 37164,
+   "sha256": "7c9c0d5203dadf0095c54bf1e03ef1a1ffb23851ab8c79a38d855f623a596d2b"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00008.png",
+   "bytes": 37129,
+   "sha256": "c0aa7ace4b3b94ab4d4afc79257b3a8299ab8558b980dffa4c222c99915603f7"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00009.png",
+   "bytes": 36970,
+   "sha256": "c434b58df06f84aed84bcc29a91df654767bfa3d4203ddcb787eb2e03b56f37d"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00010.png",
+   "bytes": 37065,
+   "sha256": "485a521b1baddecd98447df2db196efcee1613fd280d18e51b9e1706bb0e86bc"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00011.png",
+   "bytes": 37224,
+   "sha256": "3c0d13fbc9123349b42ea6360f9dc3a41630cd51f9c86fefa623905a02f6cb36"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Idle 3/Storm3_Idle_00012.png",
+   "bytes": 36858,
+   "sha256": "8576fc506f6d8bedf7da54f43752a02974ab894a5440a6cb18b8bc51920f71e1"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Lightning 1/Storm1_Lightning_00000.png",
+   "bytes": 118815,
+   "sha256": "98281815cad995c1c5905b11915edc5c1192834100b6538e1b648b2c0c5a2934"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Lightning 2/Storm2_Lightning_00000.png",
+   "bytes": 62129,
+   "sha256": "f0d3536c633bad50e134ca7c874632fe170620ab2c495a8c249b23dfd5367e44"
+  },
+  {
+   "path": "sprites/Environmental/Storm/Lightning 3/Storm3_Lightning_00000.png",
+   "bytes": 61990,
+   "sha256": "cd4ec3142378e440f40b8c897bc700e2d262339294363766fcde3aa4b1be80b9"
+  },
+  {
+   "path": "sprites/Environmental/Storm_Lightning.png",
+   "bytes": 152412,
+   "sha256": "b99b29a0984b19c3e583d45d5f64e1bce936fd5e3f9ac3a5c6833166d95bbf7d"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00000.png",
+   "bytes": 21225,
+   "sha256": "d2593909427f6139a39b969fcde0575de92acc954046889f32e22345a296cbe2"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00001.png",
+   "bytes": 21429,
+   "sha256": "823b1326bf29b94fbf11d255cd1c2d9d1c64ae7870f87d7a04821ffd1fcac6b3"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00002.png",
+   "bytes": 22380,
+   "sha256": "698853c3d3f2afbda1d8ba037324f9edd6e20deae17a00f77d0eca65e6d3d5c6"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00003.png",
+   "bytes": 21896,
+   "sha256": "d30ee54b5650f5e159b25a3d00e81c2beda76c68ab6374e568fa4a25c4075485"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00004.png",
+   "bytes": 21560,
+   "sha256": "a67c766244620be8794c392580a942639f269339c6f5a67b046db37630423dfa"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00005.png",
+   "bytes": 22425,
+   "sha256": "0af255ff14c4220cab31b5b2ce2ada8ab80037be9d19759e9d42aa89be116ebc"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00006.png",
+   "bytes": 22613,
+   "sha256": "a6dd07e508e18579a1f784f800e75b329f83c38aeffa258c401d1d1d4ca5ead2"
+  },
+  {
+   "path": "sprites/Environmental/Tuna/Tuna_Swimming_00007.png",
+   "bytes": 21481,
+   "sha256": "eaef6261fcfa1cdbe3ed3fef2f360239d3a897c1635cb15dc03a213d300978fd"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00000.png",
+   "bytes": 8226,
+   "sha256": "889df1558246e75130fbb41102587148d3a3cd21d53b75320a2c36e11d3fc782"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00001.png",
+   "bytes": 48856,
+   "sha256": "f35b19bf38340ad7a1c7912a97aed29abc8a20f83240b6489caaa1a5f53015bb"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00002.png",
+   "bytes": 111468,
+   "sha256": "0a098c1835fa04396a4a71efb4d73e4bf86091f3bf727d7f4762ff18da76385d"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00003.png",
+   "bytes": 188269,
+   "sha256": "3656e883fe2bbe009a9608d83afd004d3ab22f43545bb8f5cb16636eeb962747"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00004.png",
+   "bytes": 284939,
+   "sha256": "c74c72efb11959d8b987fcbfdc6d464301ada8d67c6795ec354970ef8ad888eb"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00005.png",
+   "bytes": 396510,
+   "sha256": "f961d2ae5a84d6b8ee07293fcad76ca8e4e074121521af14ae2fc4215217c9c3"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00006.png",
+   "bytes": 464728,
+   "sha256": "86b7871055e402182f01f78b3122e02ae02fb4418597635620922fdc16a9f1e6"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00007.png",
+   "bytes": 517583,
+   "sha256": "6b1fa6d46bee7e9bd2cc9e09d9e4770bcc5bfffc581f6b94f4d3431545fb88fd"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00008.png",
+   "bytes": 619713,
+   "sha256": "0d1f5fe4254471a5e5029e739bec814df0642a32290fbb5757e0eb8740a2adb3"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00009.png",
+   "bytes": 643409,
+   "sha256": "9a81bf4d82f57df198a44c281223b0a3aed46c4a496bb7600676b5fe046bc62b"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00010.png",
+   "bytes": 699884,
+   "sha256": "a25698856109a3ebc4fe0a671b01d4406fa03cfba027866b1662d86b4f6d9c85"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00011.png",
+   "bytes": 818799,
+   "sha256": "02c68bb8cd5af1ee79d9dad2866144e52335c2e4c1c7061b68075a401712d8a2"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00012.png",
+   "bytes": 834458,
+   "sha256": "4a672d1b0dd3fcaf6d9289c5866a5298f9f994f815290047d468fba72ca42d45"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00013.png",
+   "bytes": 886399,
+   "sha256": "35c63b7cbc090402bb11a17d43672bc19901ed180ddda88a6b9e96605db397d2"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00014.png",
+   "bytes": 1004963,
+   "sha256": "19613f3c630fb0dd42fcbad45570f4129aaff50e5e27371477eea3760d362fa0"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00015.png",
+   "bytes": 981472,
+   "sha256": "c5ba985ef41abde94e459c9312381c0382b1f093a568123354207ece39aa53b8"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00016.png",
+   "bytes": 1026825,
+   "sha256": "55356e972520cda4e132d3489ed430cb517bb158e79dc01bd5e1bbcea144aba5"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00017.png",
+   "bytes": 1117057,
+   "sha256": "baca9e888c0b60471ba42468af8919f4c4dd39b41fe162f4ff465e7482754350"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00018.png",
+   "bytes": 1057814,
+   "sha256": "8f6a2245a16418580f210da736e01a2b7991dfb28b46d40a5d5162e6fc86f5f5"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00019.png",
+   "bytes": 1092493,
+   "sha256": "f4a5f6955cde3e6fce79f72fe595e0255010a0aceb7247422685272da89f4f46"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00020.png",
+   "bytes": 1149942,
+   "sha256": "ce20bffa6cfb6f571a00934fb42f700f9e30bea90038186eb40eb2a43992b687"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00021.png",
+   "bytes": 1064169,
+   "sha256": "02a006d79a609fc51b6e75e9f35ac63ad0449a926af94c59a64c0237b7d1ff56"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00022.png",
+   "bytes": 1078530,
+   "sha256": "0468ad0abfa4e4935347c0a91534c7740084c395c296fb49efbbedd23aef28d7"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00023.png",
+   "bytes": 1126716,
+   "sha256": "2411a83982d50da872d29ac47d13c0f2b302e81056cf101fe6d20a4613bc6644"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00024.png",
+   "bytes": 1052800,
+   "sha256": "68d820908bc6112399dd982470322592dcf7727c1db02d2140d917a2e24780f9"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00025.png",
+   "bytes": 1057555,
+   "sha256": "ae9a7c8d643d096ac469c1109a6b285bd39467833298fb762e37406ecf641e18"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00026.png",
+   "bytes": 1111606,
+   "sha256": "bb3b485c8fa2f6be1c86f16fece4178c41e88d133ed8350216f0e0da0c3d971e"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00027.png",
+   "bytes": 1034432,
+   "sha256": "46e59e441dfca09de8b9b4650476098f3217a0456de5c67142bce15978ac468e"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00028.png",
+   "bytes": 1021967,
+   "sha256": "205d3508a76acfefeecc17d6ae9d8fb2391f9f0fa03b40c2b0693913013746c4"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00029.png",
+   "bytes": 1057917,
+   "sha256": "7ab759f92fe3fff2f0ab3008f158cc4676372df3e3568815da9ba3e314b8589b"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00030.png",
+   "bytes": 977529,
+   "sha256": "36d688324870db06ca1d72cf982a5efc3de2710778a6219b04fc994c3c245f91"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00031.png",
+   "bytes": 957101,
+   "sha256": "9339835bc6542509de8c77b72bbf97e32ffdba4fe9a170335b79eb3a9143a32a"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00032.png",
+   "bytes": 1018992,
+   "sha256": "a41227b6659957d7534e8d56a86f68ee8cd990bf3e8885b35a2415b941d0dbab"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00033.png",
+   "bytes": 940137,
+   "sha256": "220dc9e3273bb6876a1e928af8ed7540c6fbdd8e5fbc4f5abeec67a214c0cd9c"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00034.png",
+   "bytes": 912841,
+   "sha256": "a21ef94c0a3b573dbc4727b87ec48891b99dffc5a807b33937de10146cfd1978"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00035.png",
+   "bytes": 971663,
+   "sha256": "5b6e1765ea993ec76a33c3d53fb5fc7371c2e745b34d6e0e49e485f69849fa30"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00036.png",
+   "bytes": 891221,
+   "sha256": "831339c7e86ff195cf997e3a33361ee692d185dc21ebf53c156841c95f134630"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00037.png",
+   "bytes": 859627,
+   "sha256": "a12e7e864d1da397d397f87b85f4dda2f3d0506c0191c578c538a77b956f7a62"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00038.png",
+   "bytes": 931673,
+   "sha256": "e143cfcadba453b04124d85304ab49392896929a8b91a97e1a43a0bc38d2a65a"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00039.png",
+   "bytes": 855174,
+   "sha256": "3b4f492ff985b5f486f9bf7af13c93520b0b81dc811a37952c5f1f8a3d30a6e4"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00040.png",
+   "bytes": 835655,
+   "sha256": "2d252cccf70935bde9afc2796e5bb02b083ec7bcfee297a91849faac01eac4d3"
+  },
+  {
+   "path": "sprites/Environmental/VolcanicAsh/VolcanicAsh_Cloud_00041.png",
+   "bytes": 912188,
+   "sha256": "d4c8d42c8237f470bd42bcbcb96184b480335b92652c0daef3ccd2961f80df7d"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00000.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00001.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00002.png",
+   "bytes": 4844,
+   "sha256": "103269ca6d964d3d4e49d06c9bf39e1052510de0f73be8f8dd1c25f0bcbe656d"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00003.png",
+   "bytes": 4686,
+   "sha256": "af243e4ab29e5d1bbc4c5c958d48db97164f2ae122e6186c1fee77569f52677c"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00004.png",
+   "bytes": 6866,
+   "sha256": "af53a8015faf56ba0ed4ab61db4453c8e895a63192f7acf0865a69d6224aa309"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00005.png",
+   "bytes": 6844,
+   "sha256": "faaaaede96b765444916585451dabc77ca45e3558e980a56783f71b318b37d16"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00006.png",
+   "bytes": 7089,
+   "sha256": "ccf16a57a2d3df79d43f08f82d7e9a2c62eaeadb660ff5e2e664512da69df5f6"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00007.png",
+   "bytes": 7136,
+   "sha256": "e166a237773332630fc97ec871aa50edb9c2c022c65eec024cbea80101f63e4b"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00008.png",
+   "bytes": 7215,
+   "sha256": "263f691cc76033c04ccfc8d5e9d8dbae3eac78f5539ab1fdbb514ffb44d1b19b"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00009.png",
+   "bytes": 8202,
+   "sha256": "bd7a6ca1751a6f55862ac1f7f4de91ed8f5273e42b4403a945e2187871d249da"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00010.png",
+   "bytes": 7570,
+   "sha256": "15ff191b295be1adc3dbb4a1fe870033404c492b603331a4d95932baa340aaa3"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00011.png",
+   "bytes": 6757,
+   "sha256": "fd4ce1a2e625cd0e030c2f57d8c265946407e0070fa78a6ead596cc03ce52e1e"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 1/Sea1_Waves_00012.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00000.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00001.png",
+   "bytes": 1870,
+   "sha256": "443b9f90813bf0dbfafa9c47bdd4430f85978c58de62f0ab7933fd6d0fabeefe"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00002.png",
+   "bytes": 8458,
+   "sha256": "c4544bcabe1c1341eefa30bfd7223aaf1aa1837f23ee0b9544de3073a280a785"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00003.png",
+   "bytes": 8151,
+   "sha256": "cae5fac4f1c380578b7b0d14bf6fffbf286e8ef6f121bc6d4df4ad829cacf948"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00004.png",
+   "bytes": 11517,
+   "sha256": "97e18ac372f48d49fa5c54be50faa3ec3d5b69c3e92c488af5779858d28da676"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00005.png",
+   "bytes": 10944,
+   "sha256": "a6cd875c6ec9730f31841f843748d3033dd45f78bbc3db94aa18f50c58b968bb"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00006.png",
+   "bytes": 11379,
+   "sha256": "f780bb2627cc9d0216d7e0b491c3b3a5e1109f8a08eeb4a7331f8331582e6a13"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00007.png",
+   "bytes": 11490,
+   "sha256": "a830d587b65734f578a9a45c8691480f3b184f912c7700eed0f23050be4379d0"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00008.png",
+   "bytes": 11420,
+   "sha256": "dcf24114863a51c2f0fce145e984c13d7bacfb82745d3de9189a1eecc820837d"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00009.png",
+   "bytes": 13628,
+   "sha256": "33329a9a2bf2943ef2dfa88c54aaaa56365b143f638b443644f2406ebcf733e2"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00010.png",
+   "bytes": 12660,
+   "sha256": "59114f8f9e367c5ea9a8c9c30816b903b5aafe5be420a0345f779c9107e9611d"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00011.png",
+   "bytes": 11388,
+   "sha256": "beefa0b72036313ff71d245b36c46f87d599538dad2a066a38752a645c218f39"
+  },
+  {
+   "path": "sprites/Environmental/Waves/Waves 2/Sea2_Waves_00012.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/WindGust_Blowing.png",
+   "bytes": 12943,
+   "sha256": "8253910fd8ad51a35f7de925ac5ec3f0f735c0b9a9855ca0ded1b1ee21f752e2"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00000.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00001.png",
+   "bytes": 2819,
+   "sha256": "7c7319fe129e1ba536d96150cf5a583dae6742d291ce635792693eaf26d390ff"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00002.png",
+   "bytes": 5683,
+   "sha256": "d8a37084798ff6af9e64be8edf33518fd57ec86e92fc96405e91e3d6270d0641"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00003.png",
+   "bytes": 7258,
+   "sha256": "f00cbd2a4ff3c31591d99030675748968072ae7f062aff17cbc361084c1a8915"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00004.png",
+   "bytes": 9029,
+   "sha256": "55ce0b55908dde6059e28c1d6e2f3dcb67a6a5f728f0e5c0a91dc987ec5877b6"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00005.png",
+   "bytes": 9800,
+   "sha256": "a2136fd6c140c793cca768f8be3973ebd75b7e94b67388fb5da93d06b081b947"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00006.png",
+   "bytes": 11190,
+   "sha256": "9e6fd4310872efe61c505278d8cc433cc6140c5d518da90785765972d164335c"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00007.png",
+   "bytes": 11689,
+   "sha256": "0ff8a23366de0ce11e6a25ecd6a38f8bd75519acc80a19d3c42510cb2210bf6c"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00008.png",
+   "bytes": 11715,
+   "sha256": "4dd0092bdd756a470bbd947d2f26eb7ff27e3a347a7d0e99957668ad4194e651"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00009.png",
+   "bytes": 11757,
+   "sha256": "725c19f22c79851829ae8b8e07e73cd1b21e00078d915a13869112d68021994b"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 1/Chill1_Blowing_00010.png",
+   "bytes": 10689,
+   "sha256": "b945ebcbbebd3761bd7221497816487f79bd879bdf64d65be3b1ff77393e04d2"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00000.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00001.png",
+   "bytes": 2891,
+   "sha256": "bde7058588158f969df87af2027c0ec555dfd3ab2ef2e89482f77bf72dca51a4"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00002.png",
+   "bytes": 5426,
+   "sha256": "e860f3a01a0fafaa51b8f715c4c07fe3df7bb05c9931783ab03225727e520d4c"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00003.png",
+   "bytes": 6417,
+   "sha256": "0910a893a7d333d653f6c929818293276b42ad04c587c52cda40ee52ae385d03"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00004.png",
+   "bytes": 8065,
+   "sha256": "4337705cf0654c1865bb523ad04d27d28dfdf4ebcc19dfd39d6f0c26fad9697f"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00005.png",
+   "bytes": 8491,
+   "sha256": "f646e4ab62e685b3a86a90440710853fb5938663129937eaacada3375cfa8a5c"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00006.png",
+   "bytes": 9490,
+   "sha256": "382f69f87a4e15dfe027579d290baf14f0b95c183dafc75862c2e558d655f84a"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00007.png",
+   "bytes": 9728,
+   "sha256": "2b4936290ef6876a0cda8cce1b6c475ec0f850cccd0ce812516c82900bbe7ce9"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00008.png",
+   "bytes": 9742,
+   "sha256": "76b3dc24985cb5f8c577b6c83a7b251851708323e7bf371f89723dbea243791f"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00009.png",
+   "bytes": 9613,
+   "sha256": "3096e010d4b1dc9360515e2c2dd069778eed2740142a37591d3d63c78892d8da"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Glacial/Blowing 2/Chill2_Blowing_00010.png",
+   "bytes": 8709,
+   "sha256": "e63eed2b9ce63c16d11f992d55863409b9814209f0ba02551d30a1dcf8fac1b6"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00000.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00001.png",
+   "bytes": 3001,
+   "sha256": "9473149ecd32eb002a3c8a6f897b50d7b1351fe03c3a232a0df1d5768a4106d3"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00002.png",
+   "bytes": 4913,
+   "sha256": "64ec733697737fa4cfa29481da2e48ce72cbcf4950e776524a175f624ffae2b1"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00003.png",
+   "bytes": 6106,
+   "sha256": "753473e3e1e1b71d81ccbedf6a1c0e3e57d3100736f7217142ae22c42a163d1c"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00004.png",
+   "bytes": 7345,
+   "sha256": "7dcc339966d4979ad9148f9495d733bcdca8ae057c2d4566636ba0b062e2ccaa"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00005.png",
+   "bytes": 8190,
+   "sha256": "c52e5904e7a79de5f915d2b49b5483d46382255a8f46d77a5de923865f1eff22"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00006.png",
+   "bytes": 9525,
+   "sha256": "1d29268d6e6759d5319760d108a440a9e0d862cb5ea2a7d1c4434a4dd1b4607a"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00007.png",
+   "bytes": 9995,
+   "sha256": "31a68e1d0261b67ea41d8cbcf2eab9a2440952505a62e138b48b9eb5e1c800d4"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00008.png",
+   "bytes": 10117,
+   "sha256": "ea28d1b2370ed968b18f899dcf0a9e1f6e32d484269bcacac1a306839b46d093"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00009.png",
+   "bytes": 10167,
+   "sha256": "cb322472f537b741bb8f086e7b3bede27cd0336d5f2ee46135d4f9b3ff781c10"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 1/Wind1_Blowing_00010.png",
+   "bytes": 9396,
+   "sha256": "044aa5bcabae005b1d1843bf360df22be24cb5f445eb0b659fc09075274e7b0e"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00000.png",
+   "bytes": 1117,
+   "sha256": "52f090045e16ed19dcd539a093cabe6af20d805d74346923d290039fcfc41ba5"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00001.png",
+   "bytes": 2769,
+   "sha256": "0ee339fe204bbe4afb0b3978ca6b2a10316ee1711a5e772715bf67f6a8810efa"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00002.png",
+   "bytes": 3128,
+   "sha256": "4b5d395ce94171e8eff15a95240ede579c1810ce3eb808c2c93f24cc23752e55"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00003.png",
+   "bytes": 3796,
+   "sha256": "33d9e810a634a29b053ed6734a967fa5df1fa52eeb200c7d7049cda40233eae6"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00004.png",
+   "bytes": 4839,
+   "sha256": "6597486963202676a6fa9ced161b9179b7970551f4af732137eeba3c9bb71ec4"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00005.png",
+   "bytes": 5406,
+   "sha256": "0bb582da5f5dd3de444fd0f90ab7067ce95a2c300a89db045ddb0b4fdcdfe30f"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00006.png",
+   "bytes": 6114,
+   "sha256": "584d3419c7ca75c610009c935c8b3e261f629f9910b7bcd4998d80f4aa5ea1ad"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00007.png",
+   "bytes": 6543,
+   "sha256": "b2c009ac4a9cab762664bf0c6fc5d407d48877c32ce11587845f2605f5434670"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00008.png",
+   "bytes": 6577,
+   "sha256": "b906e53b9246a4696bf4b54842191b4812a5a57edf74b3bb532c6881fe26ae6f"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00009.png",
+   "bytes": 6516,
+   "sha256": "5e30147f0e9caa7a37b671aed48f6ca076daf66cf3e81550d63411fe207f3c00"
+  },
+  {
+   "path": "sprites/Environmental/Wind_Interglacial/Blowing 2/Wind2_Blowing_00010.png",
+   "bytes": 6217,
+   "sha256": "bbc393d7764765c64d6479eca0f4b3cc196a07b36418a7944030e0897cc14701"
+  },
+  {
+   "path": "sprites/Epiphytes/Epiphytes.png",
+   "bytes": 26130,
+   "sha256": "fa2598eeeaaf257e951011975321735de20296e1a6e2a921c52484db059e832d"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00000.png",
+   "bytes": 74021,
+   "sha256": "8a35dee706652c29256efde4052f767ae3e9e1c2acbad165d51ddcbf9736d6f6"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00001.png",
+   "bytes": 72067,
+   "sha256": "3654f6cc35c7910f3c5ae0cfbc0a1250d8c1f6ac014e9fa9dfb8507e3708e41e"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00002.png",
+   "bytes": 66381,
+   "sha256": "41c67f26d0c9da78ec1c6b65214599ae910f03e1bfc16c067ffb0011291ce399"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00003.png",
+   "bytes": 73019,
+   "sha256": "ec5f44f659f41388c13e33beafa6c66e91eb262d6685a8cfe4be93d4625028a2"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00004.png",
+   "bytes": 72712,
+   "sha256": "30ed145b555ea3904c2be33d3c9afb21c7d0058c69ee0fccb5c47120a3504210"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00005.png",
+   "bytes": 73086,
+   "sha256": "94ff56b62dc134877d23724c1c493a174c094817d50afe178cca0cc6de51b190"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00006.png",
+   "bytes": 73766,
+   "sha256": "1e1f5d964f430ddb30d2d7387b3cdd2bfcf18552038b05d1eed469d1f3f4dda2"
+  },
+  {
+   "path": "sprites/EylesHarrier/Flying/EylesHarrier_Flying_00007.png",
+   "bytes": 73777,
+   "sha256": "389104605a435e8343ebe1b847c7104bc05630ddd68fa8df300495d83e832067"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00000.png",
+   "bytes": 73008,
+   "sha256": "99467af18110b6dd11b66ef280ea7ef49c2f7392fa2e4720bfda7ca3af13d70a"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00001.png",
+   "bytes": 69237,
+   "sha256": "528625d3fae4b0925f42d03c835399a39d5d55ddd353f17c982403a4fe974ec3"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00002.png",
+   "bytes": 67571,
+   "sha256": "5152ff8cfb59905a6b0ab013376fbec6f0cd5a39765e73eff06942b26019ca27"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00003.png",
+   "bytes": 68630,
+   "sha256": "7535f0a14c6546cae0898844909bf3cd1cb686e4edc957b62060acd2535dd53d"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00004.png",
+   "bytes": 68860,
+   "sha256": "8be8b025e4f6f0a855d6f225f0ddfaa4360c19bca994cb37ea9e3dabaecb94c1"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00005.png",
+   "bytes": 68860,
+   "sha256": "8be8b025e4f6f0a855d6f225f0ddfaa4360c19bca994cb37ea9e3dabaecb94c1"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00006.png",
+   "bytes": 74775,
+   "sha256": "887bfe226406a1ca87c1d05fb8210c48961d57a3afde4761e08f6f82945ffb8f"
+  },
+  {
+   "path": "sprites/EylesHarrier/Hunting/EylesHarrier_Hunting_00007.png",
+   "bytes": 71596,
+   "sha256": "e40027df2b963ae3821bce312e0c58189b5caeef14c612e3efef16031015de2d"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00000.png",
+   "bytes": 74577,
+   "sha256": "4ad8505e418d839489b202f09126e71d17c0bf514b2fda8ec7a89769976f0d09"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00001.png",
+   "bytes": 74740,
+   "sha256": "744bedfb741b670b087be8c1e1602e41a5aecdc3a233fdcf7c2e6485b9fb9b7b"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00002.png",
+   "bytes": 67007,
+   "sha256": "5b9fe428e037f477dd97b6c0c20dd8198a72d08f081d2177f1b6bab717053bb7"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00003.png",
+   "bytes": 51445,
+   "sha256": "fb922448de82666969ad80b20c5f6749e79491a64be512e783e78cf066b1458d"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00004.png",
+   "bytes": 42628,
+   "sha256": "03bb052bc12caea008b3724e803a1b5b27ca07ea2f260e0d83392a695d4daf33"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00005.png",
+   "bytes": 41903,
+   "sha256": "325765fe3065efa203677d23f47407c84154ef053a719d659c29f6fd015748b4"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00006.png",
+   "bytes": 45033,
+   "sha256": "5accd797d73ba9735a3ffcfd1606afac95701b19d5235d70203b2f4265ca2afc"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00007.png",
+   "bytes": 45033,
+   "sha256": "5accd797d73ba9735a3ffcfd1606afac95701b19d5235d70203b2f4265ca2afc"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00008.png",
+   "bytes": 45728,
+   "sha256": "dd34badc330a942d657737cc620925248c1d7a0e419effe64eed6169e4d86cc4"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00009.png",
+   "bytes": 46534,
+   "sha256": "e7d3512b8bac68cd3cb35add81d3d121a50612f373ea16c241ec90a450b15340"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00010.png",
+   "bytes": 47277,
+   "sha256": "7d0122581eb67993ab6cb5f254ad32faf42580664bf3cef79522e28ef1cd37e4"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00011.png",
+   "bytes": 47268,
+   "sha256": "cc5e64ad7a705f08b1310531a994502e9177fe9597b42c84e03296cbf2dac0fa"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00012.png",
+   "bytes": 47128,
+   "sha256": "462200dbaa7468fd4849702b6764eb789b069ba7386e8be0ce0a1dac5f61f92a"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00013.png",
+   "bytes": 45791,
+   "sha256": "f4893bd64743eaab216171c1f0bd1f43af9dda9541d242a47b669d980b2abe2b"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00014.png",
+   "bytes": 45033,
+   "sha256": "5accd797d73ba9735a3ffcfd1606afac95701b19d5235d70203b2f4265ca2afc"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00015.png",
+   "bytes": 51445,
+   "sha256": "fb922448de82666969ad80b20c5f6749e79491a64be512e783e78cf066b1458d"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00016.png",
+   "bytes": 67007,
+   "sha256": "5b9fe428e037f477dd97b6c0c20dd8198a72d08f081d2177f1b6bab717053bb7"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00017.png",
+   "bytes": 74740,
+   "sha256": "744bedfb741b670b087be8c1e1602e41a5aecdc3a233fdcf7c2e6485b9fb9b7b"
+  },
+  {
+   "path": "sprites/EylesHarrier/Perched/EylesHarrier_Perched_00018.png",
+   "bytes": 74577,
+   "sha256": "4ad8505e418d839489b202f09126e71d17c0bf514b2fda8ec7a89769976f0d09"
+  },
+  {
+   "path": "sprites/Flax/Flax_Growing_01.png",
+   "bytes": 16501,
+   "sha256": "7fba97c2d132a365b05cc968e4cedc0947a42bc1ab6aaec867585e600c0b8050"
+  },
+  {
+   "path": "sprites/Flax/Flax_Mature.png",
+   "bytes": 104886,
+   "sha256": "c71090d696f5b026455eaf86e696107ab136f144f7cc365f148acac21d4a86f9"
+  },
+  {
+   "path": "sprites/Flax/Flax_Size_00.png",
+   "bytes": 66930,
+   "sha256": "9fb3f415e63ed95c1c61a5ac7231d564484a60a1d62cb254323fa96d822b9aa8"
+  },
+  {
+   "path": "sprites/Flax/Flax_Size_01.png",
+   "bytes": 61737,
+   "sha256": "32000eccfed81bbc7d32d6ce25240c3aced56c172592a5ff0dff28b04c835082"
+  },
+  {
+   "path": "sprites/Flax/Flax_Size_02.png",
+   "bytes": 104886,
+   "sha256": "c71090d696f5b026455eaf86e696107ab136f144f7cc365f148acac21d4a86f9"
+  },
+  {
+   "path": "sprites/Flax_Mature.png",
+   "bytes": 977,
+   "sha256": "ec2d28f63d61742e8721322f368410d179a14668333cd84b82dfe1d607f13455"
+  },
+  {
+   "path": "sprites/Flighted/HuiaFemale_Flying_00001.png",
+   "bytes": 49245,
+   "sha256": "a1816eef33afba338c5a99134dfa09ff7c0bc85dc3e4903ab427272e025b7d2f"
+  },
+  {
+   "path": "sprites/Flighted/HuiaMale_Flying_00001.png",
+   "bytes": 49118,
+   "sha256": "c1a0f51880cf4581291d9e09386fe0b60b29d44f67cfca861ace8b387013afad"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00000.png",
+   "bytes": 37138,
+   "sha256": "8cf7d9ddd840be9f40b33adade7bbac0912c78a353f5fa53a21e5dba05e14fab"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00001.png",
+   "bytes": 38334,
+   "sha256": "4434479acd68987a459214e9cc52d27a6e9d35801d6ce8443a23ee0ae91b4754"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00002.png",
+   "bytes": 39781,
+   "sha256": "be37871f7666d11e478af6eced01b32fd1b1f2ba5aa3c729afa7359252c12e65"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00003.png",
+   "bytes": 38050,
+   "sha256": "8218cdf13c89d52681b8d287a6538e44d1a36d086f3cf68b98eadf2a5a58e81d"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00004.png",
+   "bytes": 37445,
+   "sha256": "9c4cab308ec8acd625561a9441ab18bc7110b236d02dbd1498e120365bad974b"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00005.png",
+   "bytes": 36772,
+   "sha256": "2c618dcdc1b51ce4ca8fd866a096109b1604bbc270f97d192859b20af7e1a134"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00006.png",
+   "bytes": 36897,
+   "sha256": "862d1d847fc90d5fb8de90a8c84ee7bd79eb5ce15ea5f250986490a8cd1c4891"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Eating/HuiaFemale_Eating_00007.png",
+   "bytes": 37476,
+   "sha256": "8c8dea67b68e3f55448a6c55133240e0e9ff5fb8050fdcd9cece96bffdef8f44"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00000.png",
+   "bytes": 35804,
+   "sha256": "b40b767e6587819aa68b22044030eae4c4d6410dca376238ce8c95f7359e21f7"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00001.png",
+   "bytes": 35892,
+   "sha256": "63c0122e3b723c5440c1d960e2e11a589cdd6ab2b0ed26a90f1af3b32d4c2e39"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00002.png",
+   "bytes": 35737,
+   "sha256": "17949d500124b4c44aef13545b66a267364eda580e7c2d22c36d9e390d244c1f"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00003.png",
+   "bytes": 42580,
+   "sha256": "4dd0e01dcd83fac769fa1ccb553d1df1c8ad3a94b4cf7e862df5a8fa224b748c"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00004.png",
+   "bytes": 36685,
+   "sha256": "def3c083f83a9598a2e9273d7eba3a302ae40f76b4acc30561d4dde29488613d"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00005.png",
+   "bytes": 36782,
+   "sha256": "12e98642b83ea57d73d3b2519e1d44864ca76cc26741a4f321cafa72a6c74698"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00006.png",
+   "bytes": 37982,
+   "sha256": "e3c26a8a44cc1157913020f2c63344dee58260941071f6474ee64968e8d70b46"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00007.png",
+   "bytes": 42580,
+   "sha256": "4dd0e01dcd83fac769fa1ccb553d1df1c8ad3a94b4cf7e862df5a8fa224b748c"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00008.png",
+   "bytes": 36559,
+   "sha256": "0b445dfbff1293cb9b460263e7284fcce2d7e9ad19351e75ea4c1727c855caee"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00009.png",
+   "bytes": 36656,
+   "sha256": "a8b7438c7fdf8eb72d0c00350138427867e800e5e5a6919e73a64d5bf4924d93"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00010.png",
+   "bytes": 37982,
+   "sha256": "e3c26a8a44cc1157913020f2c63344dee58260941071f6474ee64968e8d70b46"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00011.png",
+   "bytes": 42580,
+   "sha256": "4dd0e01dcd83fac769fa1ccb553d1df1c8ad3a94b4cf7e862df5a8fa224b748c"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00012.png",
+   "bytes": 35737,
+   "sha256": "17949d500124b4c44aef13545b66a267364eda580e7c2d22c36d9e390d244c1f"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00013.png",
+   "bytes": 35892,
+   "sha256": "63c0122e3b723c5440c1d960e2e11a589cdd6ab2b0ed26a90f1af3b32d4c2e39"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Flying/HuiaFemale_Flying_00014.png",
+   "bytes": 35804,
+   "sha256": "b40b767e6587819aa68b22044030eae4c4d6410dca376238ce8c95f7359e21f7"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00000.png",
+   "bytes": 35804,
+   "sha256": "b40b767e6587819aa68b22044030eae4c4d6410dca376238ce8c95f7359e21f7"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00001.png",
+   "bytes": 36295,
+   "sha256": "701e4ba422497004b286c055c139301127678d51c71ef03cd8b0d0c06af49b8f"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00002.png",
+   "bytes": 37022,
+   "sha256": "ed330ec0ce0ba1ac0040b7ef04e922778665c00c85258f06bfd2e2d862bdc952"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00003.png",
+   "bytes": 38073,
+   "sha256": "d920c19aa5437c94dd6638d5a6a867edb0389cf51ea96ce97db0dc1a928c4f07"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00004.png",
+   "bytes": 37671,
+   "sha256": "cdae1689f40fa51b1ac6b53f047fb6d2067eb58d7006238c7204ee1704ff3511"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00005.png",
+   "bytes": 37983,
+   "sha256": "14e6cb473d66eb02bac732a65200cdf8b874f6ffc922c1c4f08d159bab87642a"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00006.png",
+   "bytes": 34438,
+   "sha256": "922b49cff77712c07003ee62404201286fcc7374d67311e39eaedb11ed729bc6"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00007.png",
+   "bytes": 35886,
+   "sha256": "1ef4736fe0b9be067b3739b73afd9e568e1b8dc022b5d9db6e9654c5dcf96051"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00008.png",
+   "bytes": 37542,
+   "sha256": "63149dc9c96438974780c0b96b89a53d496c52199c122d67ef1dd314dc8f9bea"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Female/Hopping/HuiaFemale_Hopping_00009.png",
+   "bytes": 36801,
+   "sha256": "0808270478c088f144b6c05eb36fc8695f2a6def7a67c19ffc525f4c99c6fc41"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00000.png",
+   "bytes": 35560,
+   "sha256": "fb751ad1b52beab120b5f7a0834bf798b4fcd12e7156e2dc7c2e10ad7448f17d"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00001.png",
+   "bytes": 36633,
+   "sha256": "1391abec3bea581f8684a1c61276d524966fb6c8b9518cbedd2f146cc0000106"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00002.png",
+   "bytes": 38003,
+   "sha256": "789526c27e3dbdd0d710f0ca2b8c817e02d4f5e9414ef1451103dfe727b55dec"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00003.png",
+   "bytes": 36320,
+   "sha256": "815824d85294293072b5b4bf6744b5dfeb1a9f7090594c7a92dde5210d4e6f10"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00004.png",
+   "bytes": 35256,
+   "sha256": "a2209043731762ed1fe8a026649ad9d05280f102c5c79a13279b4a39173fbeef"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00005.png",
+   "bytes": 35441,
+   "sha256": "c8d6dfff120558e82c59a94b3182fd7767f7f0853788e623396bda200c18c713"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00006.png",
+   "bytes": 35209,
+   "sha256": "b9e872d9b0abec26f61a971aa86e722102ace7fa8c5e88f76766e8966321978a"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Eating/HuiaMale_Eating_00007.png",
+   "bytes": 35307,
+   "sha256": "e6109644edf0206f29de5b4826b705d2bbb825db3b0a4bf6fb6aa58d2c6355ed"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00000.png",
+   "bytes": 34545,
+   "sha256": "c3902e7df155cbdd8546fe4a068910987eaf1a7ef5460672257ab095dbd9e7ba"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00001.png",
+   "bytes": 34472,
+   "sha256": "0763b71869ad9932a61344256805eeb2492dd72328ce334444b5ecd5c4f83fdc"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00002.png",
+   "bytes": 34611,
+   "sha256": "ffba722820861bca56c6c08d7a6cf4e18e990e8175bc6de183259bcf721fa637"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00003.png",
+   "bytes": 41134,
+   "sha256": "cd4c6c6c9e3f437f08d67214fde20964e976679b36fd6a309263f8091291b698"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00004.png",
+   "bytes": 35293,
+   "sha256": "7e2f736738a39556cd72658ba0fdd66e2623c949257261ab3acbbf517e110651"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00005.png",
+   "bytes": 35417,
+   "sha256": "e5fcda2ce9822124b8dff33f2b4e1f892b02376a259e22cd4b6dc2d1d95422a9"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00006.png",
+   "bytes": 36539,
+   "sha256": "4f6ce96366322d196111113c2ffde36c6e2ba70207be49ae5436f41c180f3d9b"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00007.png",
+   "bytes": 41134,
+   "sha256": "cd4c6c6c9e3f437f08d67214fde20964e976679b36fd6a309263f8091291b698"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00008.png",
+   "bytes": 35235,
+   "sha256": "e9d2348ff2ca07cb2fdf091ef246ae9a609eaf6c8d787ca3f898a56dbb5bfe6b"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00009.png",
+   "bytes": 35320,
+   "sha256": "29991125e6ac425dfb5937c86e9d47445d8fb6f2176576557d04396cff3f2072"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00010.png",
+   "bytes": 36539,
+   "sha256": "4f6ce96366322d196111113c2ffde36c6e2ba70207be49ae5436f41c180f3d9b"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00011.png",
+   "bytes": 41134,
+   "sha256": "cd4c6c6c9e3f437f08d67214fde20964e976679b36fd6a309263f8091291b698"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00012.png",
+   "bytes": 34611,
+   "sha256": "ffba722820861bca56c6c08d7a6cf4e18e990e8175bc6de183259bcf721fa637"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00013.png",
+   "bytes": 34472,
+   "sha256": "0763b71869ad9932a61344256805eeb2492dd72328ce334444b5ecd5c4f83fdc"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Flying/HuiaMale_Flying_00014.png",
+   "bytes": 34545,
+   "sha256": "c3902e7df155cbdd8546fe4a068910987eaf1a7ef5460672257ab095dbd9e7ba"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00000.png",
+   "bytes": 34545,
+   "sha256": "c3902e7df155cbdd8546fe4a068910987eaf1a7ef5460672257ab095dbd9e7ba"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00001.png",
+   "bytes": 34743,
+   "sha256": "542eb317cc33cd4dcd6d183dcb8125d984920bf298e2956526c3442105aff0c8"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00002.png",
+   "bytes": 35492,
+   "sha256": "6d69377bbbef9a08e0457a77b96e787c544352833ebf9f8f5c45c27bfe9e9cb8"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00003.png",
+   "bytes": 36478,
+   "sha256": "6748b673584902d806cdad395cfcc08feb36f11c03463533ada2eb67917237d7"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00004.png",
+   "bytes": 35984,
+   "sha256": "f66852c9c94c77c95540accb2dc693160fe12fb95fb618e2d6f2cb53a18012f5"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00005.png",
+   "bytes": 36174,
+   "sha256": "c0da0fe355242615e96af025fd531e06d0613048729c457ceae7a1f0a8a94f44"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00006.png",
+   "bytes": 33003,
+   "sha256": "7376c6564d49ad2b8ce23fd689e0c83c23a4e27f340902d2b9fd1a65e78b243d"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00007.png",
+   "bytes": 35159,
+   "sha256": "7d16c391a34891413095bb07f4937bc8c378bd4aa89565eee9affe31adaf9d49"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00008.png",
+   "bytes": 36394,
+   "sha256": "4f84e0b1237810c10005cf3041c1059f79450c318e2028238c202110b395a5d7"
+  },
+  {
+   "path": "sprites/Flighted/Huia_Male/Hopping/HuiaMale_Hopping_00009.png",
+   "bytes": 35289,
+   "sha256": "17b9625622df146545bd943735039a947930ae0c6b3b78d52ed9ca52abeae561"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00000.png",
+   "bytes": 38788,
+   "sha256": "3ae156e08dcae758faea851d917a168108127069c44c31242137a199c8f67ebf"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00001.png",
+   "bytes": 40466,
+   "sha256": "3b14a0ecb3fd1fbd42ec8665eae41f57776d540e3113e9d46cb32f35ce09c458"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00002.png",
+   "bytes": 41712,
+   "sha256": "ebbe5fb780055bf75063522eedbb5b05853cce63a128fb5f07045de0078a87a1"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00003.png",
+   "bytes": 39423,
+   "sha256": "1b1a0b1d1ce036a1df087784788aea3add1d111e370e7696a994ddced9d32b54"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00004.png",
+   "bytes": 37717,
+   "sha256": "74a418d613774e23da7fd0cfde316274803f850337cbb28ec0759892631ebaf1"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00005.png",
+   "bytes": 37435,
+   "sha256": "b52269fcc73b7993624eb8748f17ef6664ee0de85ee89944081f508ce3dc8271"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00006.png",
+   "bytes": 37072,
+   "sha256": "8c574b7022531668d5eb8f025d941ed937ff1bf370f7b9edd5072520015603c4"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Eating/Kereru_Eating_00007.png",
+   "bytes": 38192,
+   "sha256": "cc0378f48872dbfd3e6a78b8fa7f43b21bbd9c8f357d5d9ca8b75166f11b2fa7"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00000.png",
+   "bytes": 38192,
+   "sha256": "c8acfb016c12d9df78d04d2c96ab083b204fb2bb72c8070156357d2fc165824f"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00001.png",
+   "bytes": 38054,
+   "sha256": "991fd395fd70e74959cd2cf33969160ce9b5403dec0db29b5b0dba1d0e6938f0"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00002.png",
+   "bytes": 37811,
+   "sha256": "1167514b08267b666fef3d0e929fd871c6dcb0bed44af1932e5aa4dc8ef88e01"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00003.png",
+   "bytes": 43937,
+   "sha256": "aff698e60117736cc5c8ccb78af3db21f952c52cf65cb247d3bdca33b1012d27"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00004.png",
+   "bytes": 39537,
+   "sha256": "6e583471235d1e3d1f84318882bd39a824e9ed264f13f2025e8f4ba86ea8fe22"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00005.png",
+   "bytes": 40125,
+   "sha256": "c47465ac4b5fdc6fcfdd657d28f07e4c72b6e622a1a69eb3e5540e9933558f1d"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00006.png",
+   "bytes": 40434,
+   "sha256": "ceed9944e7422e6412eadac09e72399169fd6a62df939175cdb22f7243a1766c"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00007.png",
+   "bytes": 43937,
+   "sha256": "aff698e60117736cc5c8ccb78af3db21f952c52cf65cb247d3bdca33b1012d27"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00008.png",
+   "bytes": 39530,
+   "sha256": "a10ebebe5dad57ae5853fe4df9167ad21c0db7426656370ba806c79cb170519b"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00009.png",
+   "bytes": 40046,
+   "sha256": "a293b2cb4a187c6e315bab0580c893c1e63ebf59ccc1bf89272e7c0522846fd8"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00010.png",
+   "bytes": 40202,
+   "sha256": "05b654db9d531cdfa7bee71b0fed76654b09c76fffb269a26a8924ff88226a24"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00011.png",
+   "bytes": 43937,
+   "sha256": "aff698e60117736cc5c8ccb78af3db21f952c52cf65cb247d3bdca33b1012d27"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00012.png",
+   "bytes": 37811,
+   "sha256": "1167514b08267b666fef3d0e929fd871c6dcb0bed44af1932e5aa4dc8ef88e01"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00013.png",
+   "bytes": 38054,
+   "sha256": "991fd395fd70e74959cd2cf33969160ce9b5403dec0db29b5b0dba1d0e6938f0"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Flying/Kereru_Flying_00014.png",
+   "bytes": 38192,
+   "sha256": "c8acfb016c12d9df78d04d2c96ab083b204fb2bb72c8070156357d2fc165824f"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00000.png",
+   "bytes": 36704,
+   "sha256": "e654cf6e3c773299d4192379e30a49f0938e92dc3d4def64472b913c05806dd1"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00001.png",
+   "bytes": 37833,
+   "sha256": "a5fdf6320857a436407bd3971ab240ca723d7353ecdad6383890a2f91b805136"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00002.png",
+   "bytes": 40333,
+   "sha256": "9732d283bf037158aba9cec7d50952a5dbd4997e8a1a6f69db0142ad241cc07b"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00003.png",
+   "bytes": 40356,
+   "sha256": "029aac163dbb16ac6630ae18d68b119de92b9d25d7160180b7e0b310728932ae"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00004.png",
+   "bytes": 36327,
+   "sha256": "35b902f804118c1b14ad2827f72aa0cd512ba22cdefc2d833904506cdc24447c"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00005.png",
+   "bytes": 37450,
+   "sha256": "b2033a0df90b23a6c8efcdfeba6cf13d03b8a01122892110278f3c7201048779"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00006.png",
+   "bytes": 37585,
+   "sha256": "8efdbb0fa7ee7ab44b96f6b0050349520c6f0a90a960f8b5f708ea978858a43e"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00007.png",
+   "bytes": 42412,
+   "sha256": "2f0d46a50ad0d55dc3858081e43945e87a608ef2ea9ee0f5046242cd45e5de44"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00008.png",
+   "bytes": 43800,
+   "sha256": "c66ddd675546fd6f4559e79aab87c087b983394a56db2501662ba45daf3e6e7c"
+  },
+  {
+   "path": "sprites/Flighted/Kereru/Hopping/Kereru_Hopping_00009.png",
+   "bytes": 39567,
+   "sha256": "c41829f1cc8bad1b3cfc182e84dfdfb25345b32c7f9ef062ecd143ad4e0019f5"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00000.png",
+   "bytes": 41161,
+   "sha256": "2332f453e1f91106421deb47584aae6257321c971362249cc4c09980447c5b48"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00001.png",
+   "bytes": 41387,
+   "sha256": "a0f7b58a20eab6e451695558dc44c22f4b56d1c4c8097d3969c72f0dd5f403c5"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00002.png",
+   "bytes": 43444,
+   "sha256": "b1909e50e07a16e96a53cd22458752090f88f00ae509d6a858687801b6a0e2ff"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00003.png",
+   "bytes": 41205,
+   "sha256": "6c530ca591d66cc9900b99d2b476a4d0773200c685156a7e9814994efcebaa85"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00004.png",
+   "bytes": 39501,
+   "sha256": "db50d2b177d0eeba8254c04b70a8e8fb46304db7c72027c051a6a8f14f25f095"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00005.png",
+   "bytes": 39194,
+   "sha256": "3ac6624219b0a7bb03938e591983db78cf262a5ec699031bec00d152de4a1192"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00006.png",
+   "bytes": 39495,
+   "sha256": "d3c18c17cb23ebb4dc02411a63b30596204aedaf4bf5284667db139a60406919"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Eating/Kokako_Eating_00007.png",
+   "bytes": 39402,
+   "sha256": "d903fc49b185fc126d7eafcf7dba159b21d7bdc8b10a1af4c1c21b99d0201abd"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00000.png",
+   "bytes": 40733,
+   "sha256": "4da6546d7ec59da0e40eff885376fc4fbb1d99e7e5f825b4f4c0435a903a64f8"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00001.png",
+   "bytes": 39682,
+   "sha256": "7137ea4c0a3550be3940faac42aa9d36c969ad02b430459aa44d92b7386e0c79"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00002.png",
+   "bytes": 38832,
+   "sha256": "28aec00d113ad5d087b4087f46cc0436aa31c7ffdd8aaddf467ec0f8c7968f69"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00003.png",
+   "bytes": 45653,
+   "sha256": "b7e322c69ca8904f5bca17c9c48f360381ba50ece46cfcf1a01500ee616d1602"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00004.png",
+   "bytes": 40347,
+   "sha256": "ab5a34b52f35f29bdeec626ac79c9952fe6037827d4a1e1d2c66443ae8f78349"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00005.png",
+   "bytes": 41964,
+   "sha256": "425ffd3ce44e7af45c557d19e0ead0dbbcb4bda500e4a4c847431a9c73e667b0"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00006.png",
+   "bytes": 41763,
+   "sha256": "6821af6f70af79a3df82c6b1524824bb7e1924c41566c8e09ce1ca0e9906d960"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00007.png",
+   "bytes": 45653,
+   "sha256": "b7e322c69ca8904f5bca17c9c48f360381ba50ece46cfcf1a01500ee616d1602"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00008.png",
+   "bytes": 40347,
+   "sha256": "ab5a34b52f35f29bdeec626ac79c9952fe6037827d4a1e1d2c66443ae8f78349"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00009.png",
+   "bytes": 41964,
+   "sha256": "425ffd3ce44e7af45c557d19e0ead0dbbcb4bda500e4a4c847431a9c73e667b0"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00010.png",
+   "bytes": 41763,
+   "sha256": "6821af6f70af79a3df82c6b1524824bb7e1924c41566c8e09ce1ca0e9906d960"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00011.png",
+   "bytes": 45653,
+   "sha256": "b7e322c69ca8904f5bca17c9c48f360381ba50ece46cfcf1a01500ee616d1602"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00012.png",
+   "bytes": 38832,
+   "sha256": "28aec00d113ad5d087b4087f46cc0436aa31c7ffdd8aaddf467ec0f8c7968f69"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00013.png",
+   "bytes": 39682,
+   "sha256": "7137ea4c0a3550be3940faac42aa9d36c969ad02b430459aa44d92b7386e0c79"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Flying/Kokako_Flying_00014.png",
+   "bytes": 40733,
+   "sha256": "4da6546d7ec59da0e40eff885376fc4fbb1d99e7e5f825b4f4c0435a903a64f8"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00000.png",
+   "bytes": 38615,
+   "sha256": "337b55c00d1f6ea0b177273c3ea9b11f5db57d4073d382585fb5c550491c8e53"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00001.png",
+   "bytes": 40358,
+   "sha256": "3d3f1c4a13455b4d51907552b13dfb6cfb51aae95ecea291a070010858c5e583"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00002.png",
+   "bytes": 42070,
+   "sha256": "972a1118242470a7c213dc84caed8381f7269499447c4c5a6dfadabdc50f1abf"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00003.png",
+   "bytes": 41874,
+   "sha256": "ff98fa8fa0086efb848cca42b1ec3d8fe093f437ded75bbfd6cc4a5618390241"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00004.png",
+   "bytes": 36975,
+   "sha256": "c42e75f401516ecc983e7a944886e41a29f18359a907f3c111fb15916aa6621b"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00005.png",
+   "bytes": 38257,
+   "sha256": "768f7504e47cbd18b9b03695887b2904d469af30c16c35906dc2c2d750da85f4"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00006.png",
+   "bytes": 39361,
+   "sha256": "e2e9518a164af8399a3dceafdfa5a70cdfabbf2fc0f66e963dd268da8581629c"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00007.png",
+   "bytes": 45725,
+   "sha256": "21536306f69a186eec0b2804e09c0c9542fa39eccfd0f04094cc0955e2bb3dda"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00008.png",
+   "bytes": 46783,
+   "sha256": "e72963e306ab34532f88401ff81258b6f1f9c4b89868b761584677e3be0a0a51"
+  },
+  {
+   "path": "sprites/Flighted/Kokako/Hopping/Kokako_Hopping_00009.png",
+   "bytes": 42649,
+   "sha256": "d135b3d333fad4b48092038009330bb247bbd24ce3f96d0fc2beff82dda03f57"
+  },
+  {
+   "path": "sprites/Flighted/Kokako_Flying_00001.png",
+   "bytes": 56765,
+   "sha256": "398256d94fcd1690d700b3078557e7c17000068efc4e778e7dfe804f51ec64ce"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00000.png",
+   "bytes": 45914,
+   "sha256": "2c61ed9a2fb13282edef3885a10eaa2a10f0d67896dc22f3dc5dcea57ffc8b27"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00001.png",
+   "bytes": 46927,
+   "sha256": "1297d5ffdece63a48ba52fdd1116165f7227d8da1668ddc6bff4e0dee39c9b2b"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00002.png",
+   "bytes": 45659,
+   "sha256": "ba59ed3d646c7f204324d4c819110b4eea562017410143c2474f8feafa16cc70"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00003.png",
+   "bytes": 44794,
+   "sha256": "af910fbaa24003519f9efe0ba1ad9d6e731547a92c90e8c5370763d728622750"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00004.png",
+   "bytes": 44051,
+   "sha256": "b1904c4b948822f5414535ca44aedb06dd079c62a40a826cdf4ddcac9396daa7"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00005.png",
+   "bytes": 44262,
+   "sha256": "4481f3a9a8788af6db4f1afe3d3642fbae84829f9a19e9758f212083f618e2d7"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00006.png",
+   "bytes": 43540,
+   "sha256": "8bc746a5ee19e5532684c3f76e9de5bc85a9da9838068cdf67485e5a74fa530a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Eating/Tui_Eating_00007.png",
+   "bytes": 44883,
+   "sha256": "61c1f4392e2b881cc0bd4e11395b13c60d6d0538fd8da1828e60fe6ee6570cd7"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00000.png",
+   "bytes": 45451,
+   "sha256": "af0bb910fa85f2a2d865156b3c123f9c23a93ab43e1e3afb18aba87b62c31c49"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00001.png",
+   "bytes": 45096,
+   "sha256": "d48bf68b76ce97e9a56f105a5ae5401704f7937ca734e09a718f0e916702ce3c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00002.png",
+   "bytes": 44085,
+   "sha256": "2b576110b83f31e90c26cbdd19c0157ced2ea542eaabc8e60296eb370ec8ed4f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00003.png",
+   "bytes": 48814,
+   "sha256": "3324892bdbb8fe121501318d7d2af0a7ee8b8fcb0d79740a23dbb67b2d272a7e"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00004.png",
+   "bytes": 45935,
+   "sha256": "26b0ca59c277f7a93b688891da80286a461687a66ef4a1145a3753f8c122cbef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00005.png",
+   "bytes": 46658,
+   "sha256": "7ed74bd83526f11d8c75fe6007e49f908473df0e44f4367c36486d1ab515a64d"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00006.png",
+   "bytes": 46077,
+   "sha256": "eac8d6698dffc43f100c4e29d21bdb9486458575febb77f28f070587eac95cae"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00007.png",
+   "bytes": 48814,
+   "sha256": "3324892bdbb8fe121501318d7d2af0a7ee8b8fcb0d79740a23dbb67b2d272a7e"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00008.png",
+   "bytes": 45935,
+   "sha256": "26b0ca59c277f7a93b688891da80286a461687a66ef4a1145a3753f8c122cbef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00009.png",
+   "bytes": 46658,
+   "sha256": "7ed74bd83526f11d8c75fe6007e49f908473df0e44f4367c36486d1ab515a64d"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00010.png",
+   "bytes": 46077,
+   "sha256": "eac8d6698dffc43f100c4e29d21bdb9486458575febb77f28f070587eac95cae"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00011.png",
+   "bytes": 48814,
+   "sha256": "3324892bdbb8fe121501318d7d2af0a7ee8b8fcb0d79740a23dbb67b2d272a7e"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00012.png",
+   "bytes": 44085,
+   "sha256": "2b576110b83f31e90c26cbdd19c0157ced2ea542eaabc8e60296eb370ec8ed4f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00013.png",
+   "bytes": 45096,
+   "sha256": "d48bf68b76ce97e9a56f105a5ae5401704f7937ca734e09a718f0e916702ce3c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Flying/Tui_Flying_00014.png",
+   "bytes": 45451,
+   "sha256": "af0bb910fa85f2a2d865156b3c123f9c23a93ab43e1e3afb18aba87b62c31c49"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00000.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00001.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00002.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00003.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00004.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00005.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00006.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00007.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00008.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00009.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00010.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00011.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00012.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00013.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00014.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00015.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00016.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00017.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00018.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00019.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00020.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00021.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00022.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00023.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00024.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00025.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00026.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00027.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00028.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00029.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00030.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00031.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00032.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00033.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00034.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00035.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00036.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00037.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00038.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00039.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00040.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00041.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00042.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00043.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00044.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00045.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00046.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00047.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00048.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00049.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00050.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00051.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00052.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00053.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00054.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00055.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00056.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00057.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00058.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00059.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00060.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00061.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00062.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00063.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00064.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00065.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00066.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00067.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00068.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00069.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00070.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00071.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00072.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00073.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00074.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00075.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00076.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00077.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00078.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00079.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00080.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00081.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00082.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00083.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00084.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00085.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00086.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00087.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00088.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00089.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00090.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00091.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00092.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00093.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00094.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00095.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00096.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00097.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00098.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00099.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00100.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00101.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00102.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00103.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00104.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00105.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00106.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00107.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00108.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00109.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00110.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00111.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00112.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00113.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00114.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00115.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00116.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00117.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00118.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00119.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00120.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00121.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00122.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00123.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00124.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00125.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00126.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00127.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00128.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00129.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00130.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00131.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00132.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00133.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00134.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00135.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00136.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00137.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00138.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00139.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00140.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00141.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00142.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00143.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00144.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00145.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00146.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00147.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00148.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00149.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00150.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00151.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00152.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00153.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00154.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00155.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00156.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00157.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00158.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00159.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00160.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00161.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00162.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00163.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00164.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00165.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00166.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00167.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00168.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00169.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00170.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00171.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00172.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00173.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00174.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00175.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00176.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00177.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00178.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00179.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00180.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00181.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00182.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00183.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00184.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00185.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00186.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00187.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00188.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00189.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00190.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00191.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00192.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00193.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00194.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00195.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00196.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00197.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00198.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00199.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00200.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00201.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00202.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00203.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00204.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00205.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00206.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00207.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00208.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00209.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00210.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00211.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00212.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00213.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00214.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00215.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00216.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00217.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00218.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00219.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00220.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00221.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00222.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00223.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00224.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00225.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00226.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00227.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00228.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00229.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00230.png",
+   "bytes": 43490,
+   "sha256": "46182f1e67630a4adeaa6f2022b7d86a6a869551db058a4bb6734fcf06448925"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00231.png",
+   "bytes": 44873,
+   "sha256": "a2c1f22fee84d638a513139d74fa43fc53d14f8ef30647a36fbb86b0b6bd22bd"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00232.png",
+   "bytes": 46209,
+   "sha256": "881c7f14bca747fce5e1961b5043e925cb1885b98d3ebb19ebd24c854759b026"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00233.png",
+   "bytes": 47085,
+   "sha256": "ef23faf995bdd67a17eb8de63b790f4cd31133b3ed879ebf43cb2ca273cfd94c"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00234.png",
+   "bytes": 41633,
+   "sha256": "65bfbcedfd359ee00b1aa3c9a76afca936ca0ff4ee57c905544fa9049f612a6a"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00235.png",
+   "bytes": 41067,
+   "sha256": "f981619ca8b3d4a3e84fba7e45ef8538109e34d815f57eccda73d5a85011de8f"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00236.png",
+   "bytes": 42002,
+   "sha256": "43d9605cc00c0f1eda56ce9760df440ed54d680591d4f1d68434a512ba7cafc6"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00237.png",
+   "bytes": 48731,
+   "sha256": "963a0512f22426d339eab787323b9e4979bb701ed4153fbc1ede1fd8de7d67f2"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00238.png",
+   "bytes": 49900,
+   "sha256": "c6815b06d184216bc89a415237a44ea1e4051a7c6e30e5b4afd7078c84aeb092"
+  },
+  {
+   "path": "sprites/Flighted/Tui/Hopping/Tui_Hopping_00239.png",
+   "bytes": 47080,
+   "sha256": "4643fa31d451a0466fa2d129017e435d1681925478ccb8b84854f6ee595fc4ef"
+  },
+  {
+   "path": "sprites/Kahikatea/Kahikatea_Growing_01.png",
+   "bytes": 56312,
+   "sha256": "b2de5ae2965c281e7761ab334479751065ef42146c1cb96ed015eb11921d8af6"
+  },
+  {
+   "path": "sprites/Kahikatea/Kahikatea_Growing_02.png",
+   "bytes": 157370,
+   "sha256": "d913b8c88e6faaebb3d0cc070b10c263798bed5bb702eeda3d6e87d512397f37"
+  },
+  {
+   "path": "sprites/Kahikatea/Kahikatea_Size_01.png",
+   "bytes": 271583,
+   "sha256": "14a44268842d3421a0e3723b3ec294180028f774f9f0eb6f05c879a9325e5cf6"
+  },
+  {
+   "path": "sprites/Kahikatea/Kahikatea_Size_02.png",
+   "bytes": 396912,
+   "sha256": "7f3834473e1c7b906d9d17af91124c01759564d1afd6cc1e8bf295650edd8ce0"
+  },
+  {
+   "path": "sprites/Kahikatea/Kahikatea_Size_03.png",
+   "bytes": 497539,
+   "sha256": "ee4bf50b188025b68882f94075e54acc7aee8356945f5c176d48babf503e0f1a"
+  },
+  {
+   "path": "sprites/Kereru_Flying.png",
+   "bytes": 95026,
+   "sha256": "7532e624ccafc9e0e34d84ad206729658c12d8ecccc5df61d96e4c10d0c5e47b"
+  },
+  {
+   "path": "sprites/Kowhai/Kowhai_Growing.png",
+   "bytes": 29168,
+   "sha256": "ea817b582afcdd273ede4a69674ddec3c8dd013117a935b85432d0068fbed38e"
+  },
+  {
+   "path": "sprites/Kowhai/Kowhai_Size_01.png",
+   "bytes": 134015,
+   "sha256": "219b6c2faf8e5842c78dbc69307bf3f674e29a7b65e53576bd5ba97f9134f80b"
+  },
+  {
+   "path": "sprites/Kowhai/Kowhai_Size_02.png",
+   "bytes": 169918,
+   "sha256": "4e34734ca94164b8620b1a613b551f62ed7e8cd28e6f1f9ed6c2b531d155cd4e"
+  },
+  {
+   "path": "sprites/Kowhai/Kowhai_Size_03.png",
+   "bytes": 209324,
+   "sha256": "29cd0115ae29f1bfffaf76e3c0d0128c6844555070057430b811887b9b2fe23c"
+  },
+  {
+   "path": "sprites/Manuka/Manuka_Grow_01.png",
+   "bytes": 33632,
+   "sha256": "62e22e6c48a97732254e12884288ebdb155557c3732e8ac256cf4cc1bdde2d2a"
+  },
+  {
+   "path": "sprites/Manuka/Manuka_Grow_02.png",
+   "bytes": 93501,
+   "sha256": "a3a1cc3869e88b526df628b081644ffab43e0f545792630434bd19ad9b450605"
+  },
+  {
+   "path": "sprites/Manuka/Manuka_Sprite_00001.png",
+   "bytes": 205702,
+   "sha256": "0ea408aceabff118726cf5a118e2139ca642dbc7b7f978bc3fd10b45126e0246"
+  },
+  {
+   "path": "sprites/Manuka/Manuka_Sprite_00002.png",
+   "bytes": 175640,
+   "sha256": "689ca1884d5b75c3a67c1d7eb7db544b0eee3fe9e8737bb414c083e4e7689a70"
+  },
+  {
+   "path": "sprites/Manuka/Manuka_Sprite_00003.png",
+   "bytes": 158350,
+   "sha256": "67b77dd0184abb5200dbb9fc31bde8064a4725d2149af2d3cb855e3e126426e5"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00000.png",
+   "bytes": 59829,
+   "sha256": "86b9e4865a2d4db8b68267f8dbfa1ebfb2ef0a3e6574fde7c3533dd2f536e27c"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00001.png",
+   "bytes": 59611,
+   "sha256": "1d33fbda738006c65c8de4fd21f1ab7b5292bdc44d1dbae3089b87deba619639"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00002.png",
+   "bytes": 56499,
+   "sha256": "efc5ddd30388e14a1dc1769e6c06147b6d5194b656ea88f62e3a0e37a91d62f1"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00003.png",
+   "bytes": 56923,
+   "sha256": "a9d7ee9c3cff3a8b1faa9173a8adc22fae437023cabbba1fbe1d69d72f304b66"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00004.png",
+   "bytes": 57561,
+   "sha256": "de24ae27ef2bb43fb6b5d89c2a1721c884e785ed3d137a3e6f7ac7ff1952e604"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00005.png",
+   "bytes": 56861,
+   "sha256": "142af017490a391a4f9a536555921581d1a8d0a751a4ab24a65f3b6800ec6333"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00006.png",
+   "bytes": 56528,
+   "sha256": "dc17e78a4a288cd8336b7f48f7367d9090ebc64676feb32dd0353a58e4ec2d14"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00007.png",
+   "bytes": 57092,
+   "sha256": "98d0f749d213e4b6c6848e3abae8b710e2459efddd4936f41953fc0869ced20a"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00008.png",
+   "bytes": 58421,
+   "sha256": "bf756a728dc538affca61916e90b648941fc452b71d2654ecd83753f73701325"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00009.png",
+   "bytes": 57068,
+   "sha256": "96705935e85c2f44a987f67976d54d206b635c86ad1fcd764be31e5d5a97441a"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/BushMoa_Eating_00010.png",
+   "bytes": 56499,
+   "sha256": "efc5ddd30388e14a1dc1769e6c06147b6d5194b656ea88f62e3a0e37a91d62f1"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Eating/debug.log",
+   "bytes": 415,
+   "sha256": "bcd9403451043325aa78288e5e4a118be6322f811c375bc392799cf3b61421a1"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00000.png",
+   "bytes": 60271,
+   "sha256": "ba77ffdf7a9dce3acec2af631ff33ce9ea6323329b4edf432c6d497f741fd45a"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00001.png",
+   "bytes": 60975,
+   "sha256": "f54e7116f33983b0c82b6f7d806c9a833c58ef99f8732eb48ba25a602dd86a6c"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00002.png",
+   "bytes": 59215,
+   "sha256": "6dcb072774fb49225172365ddb2f7f1ccd673879153c4c667aeaff971715ea3a"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00003.png",
+   "bytes": 59132,
+   "sha256": "20431d784608bc009d181edddefe8c3140c1e6b884289a1529f6dc64bdc36d44"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00004.png",
+   "bytes": 58802,
+   "sha256": "b626b93dcd6a377f052d07d688a9e1129938e8303ff30fcd6fa2516d9d7761d0"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00005.png",
+   "bytes": 58982,
+   "sha256": "e5a065604b941e74e03269374eac85deafd923a5873a1a30dfc601e741d59c9f"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00006.png",
+   "bytes": 59196,
+   "sha256": "371ce9b4253ced47f01e7c727ff7ef3bc70f86dac2f7c88a7bfdcec896a57f3b"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00007.png",
+   "bytes": 59091,
+   "sha256": "bfe31b7622a76254f350880337ba7c57a794aef356772b4c9010ac227b9dabcf"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00008.png",
+   "bytes": 58913,
+   "sha256": "bba450d5ef6676202622f9ebe0b52e789aa75afebcf7aaa75c552cf4a568bd64"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00009.png",
+   "bytes": 58982,
+   "sha256": "e5a065604b941e74e03269374eac85deafd923a5873a1a30dfc601e741d59c9f"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Looking/BushMoa_Looking_00010.png",
+   "bytes": 59215,
+   "sha256": "6dcb072774fb49225172365ddb2f7f1ccd673879153c4c667aeaff971715ea3a"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00000.png",
+   "bytes": 59829,
+   "sha256": "86b9e4865a2d4db8b68267f8dbfa1ebfb2ef0a3e6574fde7c3533dd2f536e27c"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00001.png",
+   "bytes": 60475,
+   "sha256": "55e9f0d98ef210210c1bf78a00fb7452bcfc26318da75048653250a0e5a0cbd6"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00002.png",
+   "bytes": 59179,
+   "sha256": "b8d2785fde89a8e49de5b4ab454a8438b25f72bd45e9025037baa4ff233ac0aa"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00003.png",
+   "bytes": 61055,
+   "sha256": "3d74c28ac885025c82d55b7103e1e336a928c1c5699fab6c66c0ee5af2c064c5"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00004.png",
+   "bytes": 59178,
+   "sha256": "701ff77b277b74a5a06494222e6a2f34ac3cec00f9b463413c4f7a3ff013a01e"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00005.png",
+   "bytes": 55403,
+   "sha256": "58c93eeef0977e0d3462fc14fe2ca6b2993246285637422565776508010f12ab"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00006.png",
+   "bytes": 60264,
+   "sha256": "f98a3ab06c7dafcbd8745ba7f7486fd2e9a5e5163bf82e53a0e212fc85881d05"
+  },
+  {
+   "path": "sprites/Moa/BushMoa/Walking/BushMoa_Walking_00007.png",
+   "bytes": 60572,
+   "sha256": "04e3b6ccaabb24610984e1281835e08f125876d2e9ea4c45a518c268a3e2f713"
+  },
+  {
+   "path": "sprites/Moa/BushMoa_Running_00001.png",
+   "bytes": 62832,
+   "sha256": "f339d6bc8d8af32e029b37662ef85e91ad9df243a84a9e6b5e430450c50b2097"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00000.png",
+   "bytes": 59013,
+   "sha256": "17c4ece585ac0d92152f5357c4a635d1fea090d0b59d6d5ae1beb79568d4e1ac"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00001.png",
+   "bytes": 59239,
+   "sha256": "3e1cfae618e1d532510e64d7243ac5a394ba26edfb3be03c537d3779cfedd976"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00002.png",
+   "bytes": 56268,
+   "sha256": "96ce99e0b9f140a8b78edbf5ee32200296e43eeee8a4ae11ee1bde570b9cbde0"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00003.png",
+   "bytes": 56615,
+   "sha256": "b969c962a261a52c4702242b0799e75ae84b8b3826a5d71901bf9333b4e67341"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00004.png",
+   "bytes": 57161,
+   "sha256": "a2345d7ce32979f9945e0ac3845753460a453f86783ca60988f24459b2fbcd2d"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00005.png",
+   "bytes": 56560,
+   "sha256": "30222fa4a1b29d5c33d7b8d0c655a49b5ffc38bd75bfb66a2bae8483f2d62b86"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00006.png",
+   "bytes": 56325,
+   "sha256": "05a993baa5678ec1490d765ef9334aaa70d822b9adcedfff64321681fb721b35"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00007.png",
+   "bytes": 56814,
+   "sha256": "1ad01be514a1c1b6a16e2d9dcfa976253507a976d0b5233df3faa22067835290"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00008.png",
+   "bytes": 57755,
+   "sha256": "ac4233a3ed27f573e082b4a07e9ad24a4e75cf2c123cc1c5d5e07e675cd3a97f"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00009.png",
+   "bytes": 56765,
+   "sha256": "f19a155e5b8f8dc87413445cddcde31ca708738df05bc667de53c3f039085413"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Eating/CoastalMoa_Eating_00010.png",
+   "bytes": 56268,
+   "sha256": "96ce99e0b9f140a8b78edbf5ee32200296e43eeee8a4ae11ee1bde570b9cbde0"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00000.png",
+   "bytes": 59571,
+   "sha256": "bca45ffebdd5c479ebc9de8b17846866df1fd4430ebfebacaaac49cf7d125f77"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00001.png",
+   "bytes": 60462,
+   "sha256": "94d5f35715ac59ee189fb6fe0c8fb36c7dcabd19266d5cf2eec1848149d7b079"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00002.png",
+   "bytes": 58575,
+   "sha256": "998f7586d20b3364a71aa8de5fb8db73aa9fe21a82fbb5a61aa8d41ac0921419"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00003.png",
+   "bytes": 58495,
+   "sha256": "7441f06db637c402429abbd3b959a040f421fa4beaa21ef87afbf32005fd5e70"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00004.png",
+   "bytes": 58079,
+   "sha256": "4b335347af8931e293c19ce911ef197958b5c522beadc69bc8e603977975e830"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00005.png",
+   "bytes": 58456,
+   "sha256": "98e962a9bbc93d079f85c8916c7178cd2c7d9256f69d8b14bcdb711ea2e88a78"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00006.png",
+   "bytes": 58654,
+   "sha256": "4b6582d1264e029db4640eac1b4531ae8eefc4c3ba3dc20c95e87af5ea4188bd"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00007.png",
+   "bytes": 58419,
+   "sha256": "ad4a08fb8dca51b7e05a6f6192992e389678064177e70f9ba1e51cd24e77bf7a"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00008.png",
+   "bytes": 58154,
+   "sha256": "9027dc6969dc0676217964134bd598f5747038c6450b3dc23af43a78d0f6a383"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00009.png",
+   "bytes": 58456,
+   "sha256": "98e962a9bbc93d079f85c8916c7178cd2c7d9256f69d8b14bcdb711ea2e88a78"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Looking/CoastalMoa_Looking_00010.png",
+   "bytes": 58575,
+   "sha256": "998f7586d20b3364a71aa8de5fb8db73aa9fe21a82fbb5a61aa8d41ac0921419"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00000.png",
+   "bytes": 59013,
+   "sha256": "17c4ece585ac0d92152f5357c4a635d1fea090d0b59d6d5ae1beb79568d4e1ac"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00001.png",
+   "bytes": 60035,
+   "sha256": "2e0c15210e1f1379c1793fead9a3af4cf3294c1ccc4918382121173426466ce0"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00002.png",
+   "bytes": 58418,
+   "sha256": "58dfe642f016d4bb996ddf98c6d75598172814ab2945c0468dd8023ba2eade6e"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00003.png",
+   "bytes": 60398,
+   "sha256": "96b5ca19d4c35d7c7aeee52723e2298bb215c78b91919ebb7f719753be6afecb"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00004.png",
+   "bytes": 58588,
+   "sha256": "fabbb625d6b067f35c62b89679e3a89a07a0de8dce641fdad1a7ee5a8feaea97"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00005.png",
+   "bytes": 54940,
+   "sha256": "bca183ea72a99ff30475723feabd72b5ce55268a70ede6cacc163c28b5500d1d"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00006.png",
+   "bytes": 59601,
+   "sha256": "5658f01b9bc4d3fc3e8b44ba98a787ebf6b22ef3bcd41180a3384a5968ecbad0"
+  },
+  {
+   "path": "sprites/Moa/CoastalMoa/Walking/CoastalMoa_Walking_00007.png",
+   "bytes": 60080,
+   "sha256": "9af627e2847a99c31d6da8c2f4dfc7535c4a38af20a933764821c484a3dd0041"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00000.png",
+   "bytes": 39720,
+   "sha256": "3325a47433145ab4b61958b92ddcf08aac39e9fb6bd9e3a501e088f46c87b1a9"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00001.png",
+   "bytes": 41911,
+   "sha256": "fcc5741d11abe105318d09b68f92d83c3824c4b368c8c3dcb180585e08ffa8d8"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00002.png",
+   "bytes": 41312,
+   "sha256": "6f3c17dbd9c34d52ecabdd42bd49a6eaf378ffeff0fde699024966d8ff60fb41"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00003.png",
+   "bytes": 39894,
+   "sha256": "1a8dfbd8c18918861368f1b929f006cfd82c4b838c918a9c73bc2d9540277962"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00004.png",
+   "bytes": 38712,
+   "sha256": "8e29d9ae8f3c42e0feeeabe4a9cea02b1cba6427eed66edf319c25939642943a"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00005.png",
+   "bytes": 38226,
+   "sha256": "93dd434215e57fe385583639d4ea2aeaffb9c4390c71701e4ece3469d8d8e269"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00006.png",
+   "bytes": 38440,
+   "sha256": "ff8d6405554f8d973b4bec08938ec6b8304a53d71076982ade9d8b88a01ebbb5"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00007.png",
+   "bytes": 39209,
+   "sha256": "1a2ae786248f6e18020c7f1317dfa00ea4d7383fbf1a50708a0a17f9639c633a"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00008.png",
+   "bytes": 38739,
+   "sha256": "82e07b23cee2ed9a55ed899266826729e72d56ac56022e36654193e6ba8fc9ad"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00009.png",
+   "bytes": 40726,
+   "sha256": "f8a733195860de94d2577f8ab261b549fa63e601db8be94f5b0733819920c538"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Eating/FinschsDuck_Eating_00010.png",
+   "bytes": 41312,
+   "sha256": "6f3c17dbd9c34d52ecabdd42bd49a6eaf378ffeff0fde699024966d8ff60fb41"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00000.png",
+   "bytes": 39718,
+   "sha256": "6ddfe8dde28a0c0fc3e2ded8770b312609e6b966bb38333edc3aad4ead717b72"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00001.png",
+   "bytes": 39325,
+   "sha256": "38aa34f4d6eb36d24ad5cab071178b30bba753e55a96415891ecd70339519973"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00002.png",
+   "bytes": 38753,
+   "sha256": "0632ffac505f1d3ed8650c9b83b15f32bb8a3aec93947d1c5cf430a2cf4ce46f"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00003.png",
+   "bytes": 38887,
+   "sha256": "9533ec78186bf81739e879155cd43b4504eebf9c39f7b5f216c8463c29226729"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00004.png",
+   "bytes": 38562,
+   "sha256": "e44a5b8b0e6d10b064fcbaae649f8ac5d821eabefdfff0a3af4c39b0a6c6959a"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00005.png",
+   "bytes": 38442,
+   "sha256": "e6a37e9325c88338d351d375b4e0c0489ffc2ce9885d6dffd8a134e10005cc6e"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00006.png",
+   "bytes": 38687,
+   "sha256": "c204e1539bec1f994ff02944924f3dd1331f411f30bc4744befd717da783c755"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00007.png",
+   "bytes": 38789,
+   "sha256": "140ae58aff75b4ea290e708af63b78f1b5517ae7326b5aef20676ac4f3f53857"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00008.png",
+   "bytes": 38738,
+   "sha256": "7d9d28b44233f1a076dec54bc76561d51bb238f0601a800edd0968366aac9cf5"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00009.png",
+   "bytes": 38337,
+   "sha256": "ae20b53ac51477375ddb9410ecfdb9d414561cc966325b7c170d6edd7e1aff55"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Looking/FinschsDuck_Looking_00010.png",
+   "bytes": 38753,
+   "sha256": "0632ffac505f1d3ed8650c9b83b15f32bb8a3aec93947d1c5cf430a2cf4ce46f"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00000.png",
+   "bytes": 39682,
+   "sha256": "6c7e5a25f2b490008def73aee0aed3bd53fa91c72e13dc4738cceb9dde4450a3"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00001.png",
+   "bytes": 38405,
+   "sha256": "5656efa20ed1463d7819af02375a173a08ea914609800bf03ba5f68c0f497008"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00002.png",
+   "bytes": 37279,
+   "sha256": "f828e421e216c09d939bb1766a6bd4659decba29caf30829bc1e17e3b2571aa4"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00003.png",
+   "bytes": 39175,
+   "sha256": "b878e77a6414c861f92e2c89b0e5d631c2f160aeff3d4e6783b0f2a4b7dbb403"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00004.png",
+   "bytes": 39027,
+   "sha256": "b7bf1a81df7ace6d8d426ac596b8e5912aaca217eca4b5342b04c95ffcba668e"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00005.png",
+   "bytes": 37032,
+   "sha256": "940b08d7cf34f9d60c166fd28fa4e40fbeacbedcc8b539c98cf8111e3baf7dd5"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00006.png",
+   "bytes": 38486,
+   "sha256": "4e6f79beeddc1659be1e73a2a5edc109beecbef9b0c89f4be6f7cb3f88c99ee3"
+  },
+  {
+   "path": "sprites/Moa/FinschsDuck/Walking/FinschsDuck_Walking_00007.png",
+   "bytes": 39044,
+   "sha256": "5e1d1dd225bada7c77cb0c06834766163f6e6722667dcc663eeb34a0899871d0"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00000.png",
+   "bytes": 57855,
+   "sha256": "cdf13084811126ac4d66528fa25b21d21c1939761d817e74fce3bd492abfec2d"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00001.png",
+   "bytes": 57725,
+   "sha256": "f99e97712d5913817a378d3bd7b8dd26ccef7f38f723f46fc2847dbeee8ec92a"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00002.png",
+   "bytes": 54877,
+   "sha256": "e9c55877e59b10f5b6d27844c8e14d7d1b2524ad072aa3b2063bbffab8f9a4ec"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00003.png",
+   "bytes": 54724,
+   "sha256": "bb77d48bbc6331c166951e1a0a45585d727d687edbd5f801c481d1fb6a3d3d88"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00004.png",
+   "bytes": 55859,
+   "sha256": "280cbd83ff636e5666671ee20f2f755067fee2f2fc3ae04fdd2ddc505dfe4e97"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00005.png",
+   "bytes": 55131,
+   "sha256": "3d8f1e6373ce29ef2b158d96b77bf0c28cdfef01cbe2ca078e8e75579484972a"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00006.png",
+   "bytes": 54902,
+   "sha256": "21e8830b42f958a66c3efea391e59959c56fe8c78415e197836694fae672e48b"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00007.png",
+   "bytes": 55464,
+   "sha256": "825bed5a1da8664cf4be1e88ba5150380388b164b98ef110507c0b547c32e577"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00008.png",
+   "bytes": 56656,
+   "sha256": "6a6fac5d5b9797cc0e6a79fd6e441a058cc24e777b097b5342bf555462f63685"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00009.png",
+   "bytes": 55583,
+   "sha256": "5fb0408be0fdc2f18183449a316d880362b1f7260a5ddc264e195bd22398451d"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Eating/NorthMoa_Eating_00010.png",
+   "bytes": 54877,
+   "sha256": "e9c55877e59b10f5b6d27844c8e14d7d1b2524ad072aa3b2063bbffab8f9a4ec"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00000.png",
+   "bytes": 58423,
+   "sha256": "0e41bffe083fc91bf235205e07625023526738524dd9f06f55b6169b8871d969"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00001.png",
+   "bytes": 59139,
+   "sha256": "db795450960f0f12d9026ff8cec519f6ca2b001205ed454ad31210b7e33e1f97"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00002.png",
+   "bytes": 57285,
+   "sha256": "731b93dc8baf37bc4f159b494cd5cef39bd0b617e9aeb6095e24d0cb0db2b6a6"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00003.png",
+   "bytes": 57291,
+   "sha256": "7a80af75044d890327ebf8f28b8136676e0735f59ebd0f9761ae1a8fe1af2b2f"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00004.png",
+   "bytes": 57218,
+   "sha256": "b10187df1608235d8696eaa3aad0ebc70bb74e57bcda2a199e1daf21a4a85e6c"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00005.png",
+   "bytes": 57221,
+   "sha256": "0ea62bb13f2af33af84ec8b31265132ed00a758d4e5aff6598ecf23061480f7e"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00006.png",
+   "bytes": 57264,
+   "sha256": "50560e77072f25775f496e8a82411c2cb426bfa1f6155859496179a1de86d7e4"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00007.png",
+   "bytes": 57399,
+   "sha256": "5feda1e2f6f2b91d360b6c9c6bcb67dc66516d68aa80666736a00dbea4b022c5"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00008.png",
+   "bytes": 57210,
+   "sha256": "32133da8c00a6bda6de56c4c63cb3b731a8ed342c9303e81333789591571fa0d"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00009.png",
+   "bytes": 57221,
+   "sha256": "0ea62bb13f2af33af84ec8b31265132ed00a758d4e5aff6598ecf23061480f7e"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Looking/NorthMoa_Looking_00010.png",
+   "bytes": 57285,
+   "sha256": "731b93dc8baf37bc4f159b494cd5cef39bd0b617e9aeb6095e24d0cb0db2b6a6"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00000.png",
+   "bytes": 57855,
+   "sha256": "cdf13084811126ac4d66528fa25b21d21c1939761d817e74fce3bd492abfec2d"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00001.png",
+   "bytes": 58770,
+   "sha256": "fcb0b50370a8bd30e587868deb5d5c09b324c50ca6fde83db2b11633d49c810b"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00002.png",
+   "bytes": 56973,
+   "sha256": "5233eb459ee4a98cb72634425f47f02b299a8dca3a625cd718f339f4b53f5cba"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00003.png",
+   "bytes": 59200,
+   "sha256": "da26f7c4ea0bd0c32a3cf902ac869dbab66e69de2829d82a45afee0a1c016d6e"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00004.png",
+   "bytes": 57021,
+   "sha256": "7d3cfc83679a93969772ec04362b1243785a45ab8586a10cef109e3002812cad"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00005.png",
+   "bytes": 53233,
+   "sha256": "14d0df185efe5cf0d136dbc47c9fe6544d76620c16cf194025c4b4400a027805"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00006.png",
+   "bytes": 58042,
+   "sha256": "e60f1db6710b5364dc909114d382ccd7922579c52fe0243ce717ad6cc9bb0b2c"
+  },
+  {
+   "path": "sprites/Moa/GiantMoa/Walking/NorthMoa_Walking_00007.png",
+   "bytes": 58861,
+   "sha256": "5c310288a33464296786e8a58eef249bca547586b706f3b261a691d3fe3a4a73"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00000.png",
+   "bytes": 53805,
+   "sha256": "e2c935c39f7b8a979bda7b7ac3df40c91c57bb785c6c90eb707360ae3f50462b"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00001.png",
+   "bytes": 55308,
+   "sha256": "7ced5865501d09ebdbc000b00dd0071123630885067130737d7e9e8428237508"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00002.png",
+   "bytes": 53577,
+   "sha256": "2f6a21acb2b9a7d7a0fd6de0f9fec3a57522b5d9a1d729be05fe9404b0aa1383"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00003.png",
+   "bytes": 52683,
+   "sha256": "cdc6a9748253416ccdb44854c739eb022619f603fd24fb883d42c40741ad1854"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00004.png",
+   "bytes": 52204,
+   "sha256": "6856df9b4464166a7a8476623763a47ef050e79518817470a8d180af2405f4b7"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00005.png",
+   "bytes": 51763,
+   "sha256": "bc7c9f6f218a911e50d5ce861b82618a9eec4ac2a3e64f2f455966e4c1333f27"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00006.png",
+   "bytes": 51985,
+   "sha256": "128ee66708166d65e548ebd533c290313e18d01a44b05ebd80c49b6394810ef5"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00007.png",
+   "bytes": 53257,
+   "sha256": "cdca52d8e7e4228e637ff95b77a6fff3a6d53da58b89944d3dde72a0290a6849"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00008.png",
+   "bytes": 52863,
+   "sha256": "ca19c6a4d02d80553922118947374b330bf12cf615740921d050e0ac4f8923d7"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00009.png",
+   "bytes": 53873,
+   "sha256": "96daebd400a418185046b0ae7aeb134b8e0155b385595c6d0a7bc76f4a82d29d"
+  },
+  {
+   "path": "sprites/Moa/Goose/Eating/NorthGoose_Eating_00010.png",
+   "bytes": 53577,
+   "sha256": "2f6a21acb2b9a7d7a0fd6de0f9fec3a57522b5d9a1d729be05fe9404b0aa1383"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00000.png",
+   "bytes": 53798,
+   "sha256": "553d81d9e208d1fc4dbebcd271eb0559c50b5d7b176a4a66f44eb5db94f608c8"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00001.png",
+   "bytes": 54286,
+   "sha256": "6c943f90ef9d46b48f70066372a340e6bada89528c46235ca6a4fe6fec326375"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00002.png",
+   "bytes": 53029,
+   "sha256": "5dd4a8e35c2391a95d0b4eab5ac06485e978a91acdb1867cec8fee7c68c36747"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00003.png",
+   "bytes": 53150,
+   "sha256": "d99706b78a061fa64fac2527e87d1427e5836eed519a0f428309c1fce14f727f"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00004.png",
+   "bytes": 52683,
+   "sha256": "3cc7ae62d90616ecc769f7819499c02f9b1cfdaf8939132bab3cde57971b946f"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00005.png",
+   "bytes": 52876,
+   "sha256": "f11251446e3be08cac8e77ccabdfe0e338dd12bfc918e27e3dacf9cc69ab02a0"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00006.png",
+   "bytes": 53184,
+   "sha256": "ebca5bfb92cf60fc9cbfc5883b4c4f5f5c216a2c8e6dd668d6d33fbdf908e488"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00007.png",
+   "bytes": 52768,
+   "sha256": "ae8be1daa63a1b8a00689a6b6b6678168ed57f37b38b5edf9a66d4575bc40303"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00008.png",
+   "bytes": 52859,
+   "sha256": "423be1d1d181f47bca2447feaca785ac324bfaf505f27570deaaa49c0ea3f518"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00009.png",
+   "bytes": 52876,
+   "sha256": "f11251446e3be08cac8e77ccabdfe0e338dd12bfc918e27e3dacf9cc69ab02a0"
+  },
+  {
+   "path": "sprites/Moa/Goose/Looking/NorthGoose_Looking_00010.png",
+   "bytes": 53029,
+   "sha256": "5dd4a8e35c2391a95d0b4eab5ac06485e978a91acdb1867cec8fee7c68c36747"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00000.png",
+   "bytes": 54188,
+   "sha256": "a3eae2c0a33f178b676252f885dfa5325ce300a10b9481439f4b531fb9bc56cb"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00001.png",
+   "bytes": 53766,
+   "sha256": "3f6b97c0503f34a663d854386534d26053bb07864b3a80baccc4d2189ff736ce"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00002.png",
+   "bytes": 52533,
+   "sha256": "300bdaceaba0c27882730f790be539e2705c083a80ec5a9fa37d32c7864d707c"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00003.png",
+   "bytes": 54339,
+   "sha256": "9e5d217cea6f7a670250e210b6b227431f9aea024d19be2ca820c050ad540436"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00004.png",
+   "bytes": 53659,
+   "sha256": "2ea372393076b83772a0dce14b408c09ca55807af05b80dc9ee670d8b4ad4de9"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00005.png",
+   "bytes": 51367,
+   "sha256": "c84e193942339bf8bd9fb0c26ccba694488b6c0ae52ad164d56d2df15bf1fefb"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00006.png",
+   "bytes": 53058,
+   "sha256": "8228ffae76825a9bab71048cfc2f6041a3e0842db5c5e4b76909a7afd1b18fed"
+  },
+  {
+   "path": "sprites/Moa/Goose/Walking/NorthGoose_Walking_00007.png",
+   "bytes": 54386,
+   "sha256": "01ab318599891458f0387814592eb71fa88844df6c473fe766c04d9b26bc36fe"
+  },
+  {
+   "path": "sprites/Moa/Goose_Running_00001.png",
+   "bytes": 61675,
+   "sha256": "d2012bad43818f448160928ca25fcf20000ceae4834c1881c56d81fd31c29221"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00000.png",
+   "bytes": 38007,
+   "sha256": "d1b8b54db9ec96d0cc4f47e75e39237e3d5848ae47f2c9f0ca7f092cc1359aff"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00001.png",
+   "bytes": 39962,
+   "sha256": "a39e91ab4423a7752f92146fdaae6cab4e56a5a319d60cd2a1647a559e23673f"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00002.png",
+   "bytes": 39647,
+   "sha256": "481c42e0a5040ebc0a1a81a327a4efd6f1964d01976e94f9b88f5faa2c51c410"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00003.png",
+   "bytes": 40203,
+   "sha256": "340837ff0453e29b238bf8c23ed7bc9b78c357f5c7f408681e7b0faf7078a57a"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00004.png",
+   "bytes": 39493,
+   "sha256": "c6986c8d9ef0fb821058888099bb7b7fff922575bc1ce693b1037057f2804470"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00005.png",
+   "bytes": 38795,
+   "sha256": "e94823f7126f482c5919140706040ae7112c38666c033ceaf785d5a877a6eaab"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00006.png",
+   "bytes": 40158,
+   "sha256": "2bfe4bca7f734137790d5bfed1801da7d276cfe380cdb941a81711c436d64606"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00007.png",
+   "bytes": 39636,
+   "sha256": "c61771fbf9d53b437fd32f31ca7f581c3efc7849c69aa3d3eeb6a178146cde24"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00008.png",
+   "bytes": 37814,
+   "sha256": "87d139edb8f637a7dde39bea213dffd9a60286a7e51d86681c352139f24bcc69"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00009.png",
+   "bytes": 38711,
+   "sha256": "87699425062467542c9b767d66a3b0c0a03c25fdb9d61137770e6c53381dca50"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Eating/Kiwi_Eating_00010.png",
+   "bytes": 39647,
+   "sha256": "481c42e0a5040ebc0a1a81a327a4efd6f1964d01976e94f9b88f5faa2c51c410"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00000.png",
+   "bytes": 36265,
+   "sha256": "dcdf7c4ad2c9508dfd612fa23eeeda2144567d1c84768a98994448994088bbe2"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00001.png",
+   "bytes": 38135,
+   "sha256": "034fa920bf7df4601ec49b25c586f98362da0ff4ca0b42a2e8a58f810a7def38"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00002.png",
+   "bytes": 37344,
+   "sha256": "3c642b24fc330af398a97f338df05f8ed343bdaac30a56d16d4e50ad7646bcdd"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00003.png",
+   "bytes": 37038,
+   "sha256": "a7d5ec34d0b6ce8fda53580f134fc508549e900dbf0d132d9021104074cc966f"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00004.png",
+   "bytes": 36995,
+   "sha256": "32f5d347c5c12275726a15babf0263bda832985038a94f98599de23d85c533f3"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00005.png",
+   "bytes": 37020,
+   "sha256": "c05722295f9e9855182321070b8daa834a2bf1f78b7c77afae94ec9bdc985bdd"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00006.png",
+   "bytes": 37220,
+   "sha256": "5bb322c8c9e13618058f4072ac3d668c69b9a4fe3167c9f7e2312849c33431c6"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00007.png",
+   "bytes": 37144,
+   "sha256": "090d19c85bc84cec647c23583c18f3c7418fb8d0822cc7be095eb3b77b58a033"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00008.png",
+   "bytes": 36952,
+   "sha256": "6edcf77f1f588a6bd671dafb5f1f7daad42a4ef1d63325791053fa590513f0be"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00009.png",
+   "bytes": 37020,
+   "sha256": "c05722295f9e9855182321070b8daa834a2bf1f78b7c77afae94ec9bdc985bdd"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Looking/Kiwi_Looking_00010.png",
+   "bytes": 37344,
+   "sha256": "3c642b24fc330af398a97f338df05f8ed343bdaac30a56d16d4e50ad7646bcdd"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00000.png",
+   "bytes": 37999,
+   "sha256": "44128b726aa56c957cdaaa45c184d015633b6455a3fcb040586c90a606f1aa15"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00001.png",
+   "bytes": 39949,
+   "sha256": "ad15e19fd07265c0801b10cd1cce8668b1f20e088feb91e9a5e815273811a268"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00002.png",
+   "bytes": 38590,
+   "sha256": "084e3898b2afbf5c92d6ba5a4f4c5f68819baeb9da92d5df47e4338ce9d7c44c"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00003.png",
+   "bytes": 38057,
+   "sha256": "ae6d3643c4aba6089dfaeb2e7f6f68f0c459788504eb11474e1bb93e8371f62e"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00004.png",
+   "bytes": 37987,
+   "sha256": "e72956c5a91c9b7eb9bec45dec8084939d750039a548a4dc17406d454b1d7e53"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00005.png",
+   "bytes": 37098,
+   "sha256": "25f2f0e809bad8dac2beefc58d91307ddd4ebc1a33fc3e189d3cc96d653f132d"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00006.png",
+   "bytes": 39464,
+   "sha256": "3d37b745894815d5214d029dc0e53011f154c234488dcb50edfaf8c01eb40106"
+  },
+  {
+   "path": "sprites/Moa/Kiwi/Walking/Kiwi_Walking_00007.png",
+   "bytes": 39392,
+   "sha256": "81d4bcc48c73e8e0d0b4e93b14017ebecf2591dde6da10c895f0c2981a6834a6"
+  },
+  {
+   "path": "sprites/Moa/NorthIslandGiantMoa_Running_00001.png",
+   "bytes": 66914,
+   "sha256": "69cea5619caf8e48f60a90c490c7b5383d04c0da359562bc407814294daf1675"
+  },
+  {
+   "path": "sprites/Moa/StoutLeggedMoa_Running_00001.png",
+   "bytes": 56044,
+   "sha256": "627040402de63756a653ba46839d663120c488c11d415bb4a39461528ea3610e"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00000.png",
+   "bytes": 46161,
+   "sha256": "d7148992a1c88fdf8a75cb7dceb495e0144832fe38ea537fcacaf59fa1969694"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00001.png",
+   "bytes": 46613,
+   "sha256": "529af1d908e12411c4fa547cdcef972150b36dccb596eb6e0a7bdcae6c05d1b5"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00002.png",
+   "bytes": 44272,
+   "sha256": "fd83084191de6d5eafb8e9cc04ec79d3440e35e0ff5160fd676a058724b6ae03"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00003.png",
+   "bytes": 43508,
+   "sha256": "9ef921d76c51542f391056ecae4192b817e15bbd0fc2c91b3640d6d81bdc91c4"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00004.png",
+   "bytes": 43127,
+   "sha256": "66ee27525da87fc3435eb0613caed6d912160cf23c61bcaa1a38586b0efa00a1"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00005.png",
+   "bytes": 43069,
+   "sha256": "6c2bc1ab06e705f3df2ff7c460aa312a57493aee9d1a1f895ecb9b75d517f5d6"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00006.png",
+   "bytes": 43125,
+   "sha256": "1e2a0c71427d922babcf72e5589e9e496df033145ac156cac8d7dc7215bf9aa7"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00007.png",
+   "bytes": 44338,
+   "sha256": "bc4cd26b41aa3968ed29995f49edc5b67710810dba30ad2fcbb96c27085f2120"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00008.png",
+   "bytes": 44789,
+   "sha256": "15b4aae9d149bb6ab88acad18c787a885c19c93216a62cadc83bfe05d6551d23"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00009.png",
+   "bytes": 45353,
+   "sha256": "5d31fdaa9448be043172ec2820cadb65a6630ea3aece8445c8bec87c12fa8371"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Eating/Takahe_Eating_00010.png",
+   "bytes": 44272,
+   "sha256": "fd83084191de6d5eafb8e9cc04ec79d3440e35e0ff5160fd676a058724b6ae03"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00000.png",
+   "bytes": 46159,
+   "sha256": "274546164f80144a625391ebdfda87e4d97510f23de2ba0d29ab1596d2cf27e4"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00001.png",
+   "bytes": 46871,
+   "sha256": "751ce42035ab95371621d9862416703ef124efde66608ed0f137ecb7f0ca0138"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00002.png",
+   "bytes": 45262,
+   "sha256": "bffc17c6bbaf407c74a9f600a67754df69713592b006b4abb285ae45865d1375"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00003.png",
+   "bytes": 45056,
+   "sha256": "d1c8cfd2616742587ae3ad9fe86f40891ca037ba61e7dc7f0c1136299ed00aa2"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00004.png",
+   "bytes": 44871,
+   "sha256": "1c04eb96bba7701d16b50960a17cfae96c96ae6aec3d64cc3124b6a9971df625"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00005.png",
+   "bytes": 45018,
+   "sha256": "9fd057c8da920e205254501ea8dcf7044a137702200b6c53983d1a29e840411f"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00006.png",
+   "bytes": 45151,
+   "sha256": "052ed17d46339fad69e2248e808ef2dca938e1be9e65f17fe609eb8b0b3b3347"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00007.png",
+   "bytes": 44919,
+   "sha256": "99e5c7c2bbd4dc04b1f381f049d5fb730dff2107b3a653736c261274ef91ce2f"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00008.png",
+   "bytes": 44788,
+   "sha256": "feac86a8f6d9c114a10ba2697708d89dc91ce588276a870823671ab886890549"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00009.png",
+   "bytes": 45018,
+   "sha256": "9fd057c8da920e205254501ea8dcf7044a137702200b6c53983d1a29e840411f"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Looking/Takahe_Looking_00010.png",
+   "bytes": 45262,
+   "sha256": "bffc17c6bbaf407c74a9f600a67754df69713592b006b4abb285ae45865d1375"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00000.png",
+   "bytes": 46522,
+   "sha256": "47e6f59a9fd5de8a4852c3ad1d71d772f74aaf37e6116a896ce8b9a2abc21e85"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00001.png",
+   "bytes": 46394,
+   "sha256": "355876a78ddc6de0505cf1bbe570938192e5116288559c44c853d00ba1fd11e4"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00002.png",
+   "bytes": 43067,
+   "sha256": "a0c8d3ba8aca8b40d99ade59d967f19f36de8e08f1b1a6d94194d9ebcd9d8b7d"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00003.png",
+   "bytes": 46273,
+   "sha256": "4e305f37cf3cdc88ab03645e0b861fa6a95f549f74f3f76fe0cf2661d5b5ca7b"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00004.png",
+   "bytes": 45891,
+   "sha256": "fbf012bb2e11dea083f2ae5c1d666a695097426c8500e41b148741062753e823"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00005.png",
+   "bytes": 42082,
+   "sha256": "2176e5e63f19ee1467402ea04dfa9b011c5a9fe30749b570d9a6d736d536be0d"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00006.png",
+   "bytes": 46596,
+   "sha256": "856d57e2c7e91b8496e31d63cab2216726eeb53e55bb22901ff02696c6354649"
+  },
+  {
+   "path": "sprites/Moa/Takahe/Walking/Takahe_Walking_00007.png",
+   "bytes": 47118,
+   "sha256": "d376c1c4273c1d01de463e2e95aed9167bc8557600be3fa81af5de0abf72927b"
+  },
+  {
+   "path": "sprites/Moa/Takahe_Running_00001.png",
+   "bytes": 49350,
+   "sha256": "986d494a9a2a60ff5f34ff10b3ed107777397bc3ef347bbfef7661abfbed768b"
+  },
+  {
+   "path": "sprites/Nikau/Nikau_Grow_01.png",
+   "bytes": 13378,
+   "sha256": "2c05221779e4f6cb7d32ba03c4f0a3aecc02166e01ebafea5911120e05baf59a"
+  },
+  {
+   "path": "sprites/Nikau/Nikau_Grow_02.png",
+   "bytes": 32217,
+   "sha256": "76daa41b58447526baf34d89bff6b5b42057f83fe6719bb7ba5dbbdffeea24f1"
+  },
+  {
+   "path": "sprites/Nikau/Nikau_Grow_03.png",
+   "bytes": 52919,
+   "sha256": "d5fdb286e156cbe5ea4623654029f826dba30ff5d9c98afe4c24dc2ecbfb9ad8"
+  },
+  {
+   "path": "sprites/Nikau/Nikau_Size_01.png",
+   "bytes": 76530,
+   "sha256": "5846e05b6ca659ace276d2897386c9090f1fb47b65dc7e1f012dca9873c1ae82"
+  },
+  {
+   "path": "sprites/Nikau/Nikau_Size_02.png",
+   "bytes": 89121,
+   "sha256": "657ac2de82b2dfd0dbf989bf4c16b7fc9cf7f0dc1cf23f56c54fe05e5d8f1c89"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Growing_01.png",
+   "bytes": 19935,
+   "sha256": "8382270bad98540e9ec3fb5b56978f2023ca231c8db283ae402a4d57821a1693"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Growing_02.png",
+   "bytes": 22646,
+   "sha256": "37b5d8483f8c9c84437074e0965cc08f10ba0938af42108f4276de6807007b4e"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Sprite_00001.png",
+   "bytes": 102825,
+   "sha256": "fac26d5643950b3f8d29297e67a5b764d2e1f912944fb5e8dcadc9319ac8833d"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Sprite_00002.png",
+   "bytes": 48515,
+   "sha256": "a304daa432f6d21968b994ad1938ff0aa03566bac7060084f573061ea562169e"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Sprite_00003.png",
+   "bytes": 40410,
+   "sha256": "c7951f1e63edaa0916c800c4430016a56044be9e5a8e0f67a558b87d96d5fba0"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Sprite_00004.png",
+   "bytes": 76809,
+   "sha256": "692922172bea88493688f8957836e83eb6dc04847965e27a7ad57f58cbd642ac"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Sprite_00005.png",
+   "bytes": 59021,
+   "sha256": "496df3902276fe2dcf843ec60cf3faf3ff8b722b2bffe0bfe196d3191634fd14"
+  },
+  {
+   "path": "sprites/Shrub/Coprosma_Sprite_00006.png",
+   "bytes": 91459,
+   "sha256": "98c0524d7d6d71a3a192718531b6db3c554f610356eb8d6d4c23e6a3495cc609"
+  },
+  {
+   "path": "sprites/Tawa/Tawa_Growing_01.png",
+   "bytes": 45461,
+   "sha256": "08f17d0585a873993a8b1317c5e2975226698c020dd220d61fd87f1b140fd206"
+  },
+  {
+   "path": "sprites/Tawa/Tawa_Growing_02.png",
+   "bytes": 114522,
+   "sha256": "189dfc64c98795e42a274012ff02446363f62928b359f9535f4de81b7c48694f"
+  },
+  {
+   "path": "sprites/Tawa/Tawa_Sprite_00001.png",
+   "bytes": 257575,
+   "sha256": "3841d53d9b29ec9e881ecd63a1ea26568ec10dd3ac41c51c1ba320084591fb57"
+  },
+  {
+   "path": "sprites/Tawa/Tawa_Sprite_00002.png",
+   "bytes": 225968,
+   "sha256": "c0ee6ee852c1a0e00f15131470486dafded52bdd47626bf458a397bf7b56612d"
+  },
+  {
+   "path": "sprites/Tawa/Tawa_Sprite_00003.png",
+   "bytes": 182407,
+   "sha256": "d42b1dafdc76d037703b113ea9eb1ebb3e70f34965b0edf0543458099e3fa84f"
+  },
+  {
+   "path": "sprites/Totara/Totara_Dormant.png",
+   "bytes": 240991,
+   "sha256": "c0d8c8b53ff24fb90bcb6cdb4a57771e45097e97b29a2d421559ef68eb16f29e"
+  },
+  {
+   "path": "sprites/Totara/Totara_Growing_01.png",
+   "bytes": 53015,
+   "sha256": "a15bf78a9a856dc352aa4519ea175ad103a9fb1f665bf5bce21860e907e3ea1e"
+  },
+  {
+   "path": "sprites/Totara/Totara_Growing_02.png",
+   "bytes": 132689,
+   "sha256": "4a96d1c5c0d3ae5f2b2e5285172cef5af6759ab4401883f9bea0ae38248cb488"
+  },
+  {
+   "path": "sprites/Totara/Totara_Mature.png",
+   "bytes": 240991,
+   "sha256": "c0d8c8b53ff24fb90bcb6cdb4a57771e45097e97b29a2d421559ef68eb16f29e"
+  },
+  {
+   "path": "sprites/Totara/Totara_Size_00.png",
+   "bytes": 214984,
+   "sha256": "79e70b06f79b8157d813b734fd42580e3be3d2cab3188d1dfe0699f44d5aa93b"
+  },
+  {
+   "path": "sprites/Totara/Totara_Size_01.png",
+   "bytes": 240991,
+   "sha256": "c0d8c8b53ff24fb90bcb6cdb4a57771e45097e97b29a2d421559ef68eb16f29e"
+  },
+  {
+   "path": "sprites/Totara/Totara_Size_02.png",
+   "bytes": 442248,
+   "sha256": "1595c77c1a222b4c1f8c50301224c6e2b107b94fc2c3c3ffa03577dfdd0012bb"
+  },
+  {
+   "path": "sprites/TreeFern/TreeFern_Growing_01.png",
+   "bytes": 20088,
+   "sha256": "3e28bea736580841ab6fcc493650400648fc1cd299e8b91b4ef77652fec0c503"
+  },
+  {
+   "path": "sprites/TreeFern/TreeFern_Growing_02.png",
+   "bytes": 64694,
+   "sha256": "5bb52c374beaef1fcbc3113b33343c45375763dd06c7a6e8969af5f7fdf408f5"
+  },
+  {
+   "path": "sprites/TreeFern/TreeFern_Growing_03.png",
+   "bytes": 84073,
+   "sha256": "d7119cb37aa143d3d075bcd2361a1033fe14cd39a4ef230326710518a87a5e92"
+  },
+  {
+   "path": "sprites/TreeFern/TreeFern_Sprite_00001.png",
+   "bytes": 97785,
+   "sha256": "75f046afca4008b84deeaa39e24f31f1e8760346e065461f429c907bf06aa76a"
+  },
+  {
+   "path": "sprites/TreeFern/TreeFern_Sprite_00002.png",
+   "bytes": 95452,
+   "sha256": "3bd5e333b444d7cd88aeab10b5f75e66d7d9667cd0fd70e1d72b8e8b8e21385b"
+  },
+  {
+   "path": "sprites/Tussock/Tussocks_Sprite_00001.png",
+   "bytes": 62880,
+   "sha256": "c9322e166006f5215f01b70112214f53c3ad5572b14c5400e759b201298b44b1"
+  },
+  {
+   "path": "sprites/Tussock/Tussocks_Sprite_00002.png",
+   "bytes": 44979,
+   "sha256": "e0982ad3093068b4871221d35f3f1bcf8f7953ef1ae5594b64f337cf96b91124"
+  },
+  {
+   "path": "sprites/Tussock/Tussocks_Sprite_00003.png",
+   "bytes": 23287,
+   "sha256": "652553556b64e2e7790d47b48465740a8fe6abd626b3d21bba71d182377b318a"
+  },
+  {
+   "path": "sprites/Tussock/Tussocks_Sprite_00004.png",
+   "bytes": 59880,
+   "sha256": "3a89e78ee4b8ade6fd86667e7b05abc0ec5d73e08f37d2b912007a43bf766318"
+  },
+  {
+   "path": "sprites/Tussock/Tussocks_Sprite_00005.png",
+   "bytes": 34969,
+   "sha256": "977e1e2c39376b5f11fda01b5a8b81e87d72db7d4085c6c4ffd2e943d00dd46f"
+  },
+  {
+   "path": "sprites/Tussock/Tussocks_Sprite_00006.png",
+   "bytes": 34508,
+   "sha256": "2efb6eebcb88367fc41b17a064080246e2083a564d9d1769d088c5843a33f576"
+  },
+  {
+   "path": "sprites/UI/Logo/Logo_Ink_00.svg",
+   "bytes": 12961,
+   "sha256": "a8108933fb97afdba5500398dc7dfa760d678efd7394dc3157d5144869b5a17b"
+  },
+  {
+   "path": "sprites/UI/Timeline_Bar.png",
+   "bytes": 194700,
+   "sha256": "12ae46b34f3ae2cfbb8d488cf5c60eed05ca43ca730fa4ef3a91fd4a50775da6"
+  },
+  {
+   "path": "sprites/UI/Timeline_Marker_1.png",
+   "bytes": 4943,
+   "sha256": "935e929b8a6b9f31efd30b201d1d51cc434ec0ae27a2a3d105ab585c1708c3a1"
+  },
+  {
+   "path": "sprites/UI/Timeline_Marker_2.png",
+   "bytes": 4923,
+   "sha256": "adef909d037dcf2e10726a6f6b2eb4d8f6d98f97f64eab8255d3bfafa618f1e7"
+  },
+  {
+   "path": "sprites/UI/Timeline_Marker_3.png",
+   "bytes": 5091,
+   "sha256": "1a76d11042f4d4a08b95a4dc35fa8e4459860ed6f760561deadbd9512d0fab43"
+  },
+  {
+   "path": "sprites/UI/Timeline_Marker_4.png",
+   "bytes": 4988,
+   "sha256": "8256a5de4716399093552cad7bcec93eff6e65ad9624eca3bae382b60068c09b"
+  },
+  {
+   "path": "sprites/UI/Timeline_Playhead.png",
+   "bytes": 8640,
+   "sha256": "e74e8870acd87ba886d5a1e54c580170c2dedb89948f8c76ee34b631c0ece835"
+  },
+  {
+   "path": "sprites/bolt.png",
+   "bytes": 726,
+   "sha256": "cdd6966d9c6345430d5b5f51148f6ba9cbb5e1e42481ee71b9beeef3ddc698f8"
+  },
+  {
+   "path": "sprites/cloud1.png",
+   "bytes": 608,
+   "sha256": "f780d504c7bd885a68c02febf0a01f02c47eff60f41655a033b5860393b060d7"
+  },
+  {
+   "path": "sprites/cloud2.png",
+   "bytes": 763,
+   "sha256": "9032f5fefb9dca066c46325759e8c43174f916fe98cdee1804f777165d9394dd"
+  },
+  {
+   "path": "sprites/eagle_hunt.png",
+   "bytes": 1450,
+   "sha256": "d9f50dcd93390baa9b4fd682f56befd929e3e20c0fb9e2f8e19dc6d435e40942"
+  },
+  {
+   "path": "style.css",
+   "bytes": 78,
+   "sha256": "973d523dfbc7a3abd558478c5ca6e23c28c17ff29bea1b519db89d0bcbe7c038"
+  },
+  {
+   "path": "tools/serve.js",
+   "bytes": 6345,
+   "sha256": "1243437320c6cacdb8930e6aa8f59c8025b68e0e3a46e1510337550976914b52"
+  },
+  {
+   "path": "typefaces/NF-Nadira-Pro-Regular.otf",
+   "bytes": 429424,
+   "sha256": "65239800bf7eb83df4f5255d2d75f930a70edb0c1b46b87861831c0a582df604"
+  },
+  {
+   "path": "typefaces/NF-Nadira-Pro-Regular.ttf",
+   "bytes": 562596,
+   "sha256": "4a307199a22ebc0f1d80eba43a25fdfa6a3fef250194db0f5082e87ee1abb9da"
+  },
+  {
+   "path": "typefaces/OpenDyslexic.ttf",
+   "bytes": 71969,
+   "sha256": "46fdf219c95b962e77ba5103deda9f4957e27aac6fed9b563c202b6b5c140cb2"
+  }
+ ],
+ "totalBytes": 98849759
+}
